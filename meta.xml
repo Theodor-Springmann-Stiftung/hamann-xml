@@ -12963,8 +12963,8 @@
         </ZHInfo>
       </letterDesc>
       <letterDesc letter="674">
-        <date value="Berlin, vor oder am 16. November 1782" />
-        <sort value="1782-11-16" notAfter="1782-11-16" />
+        <date value="Berlin, 16. November 1782" />
+        <sort value="1782-11-16" />
         <location ref="1" />
         <senders>
           <sender ref="60" />
