@@ -10472,6 +10472,10 @@ vmtl. Anspielung auf <link ref="berens-ca" linktext="true" /> und das Heiratsver
 <link ref="at-mo5" subref="at-mo5-1" linktext="false">5 Mo 1,28</link>
 </marginal>
 
+<marginal letter="143" page="321" line="28">
+<bzg>medii termini</bzg> Mittelbegriffe eines Syllogismus, hier allgemeiner für vermittelnde Instanzen
+</marginal>
+
 <marginal letter="143" page="321" line="33">
 <bzg>Moses&#x202F;…</bzg> <link ref="at-mo2" subref="at-mo2-34" linktext="false">2 Mo 34,33ff.</link>, <link ref="nt-kor2" subref="nt-kor2-3" linktext="false">2 Kor 3,7 u. 13</link>
 </marginal>
@@ -29231,7 +29235,7 @@ Brief Nr. 248
 </marginal>
 
 <marginal letter="248" page="209" line="17">
-<bzg>medii termini</bzg> vermittelnde Begriffe
+<bzg>medii termini</bzg> Mittelbegriffe eines Syllogismus (bei Hamann häufig allgemeiner für vermittelnde Instanzen)
 </marginal>
 
 <marginal letter="248" page="209" line="19" sort="1">
@@ -53913,7 +53917,7 @@ Brief Nr. 432
 </marginal>
 
 <marginal letter="432" page="152" line="5">
-<bzg>medius terminus</bzg> dt. Mittel
+<bzg>medius terminus</bzg> eigentlich Mittelbegriff eines Syllogismus, hier übertragen als Vermittlungsinstanz zwischen Sinnlichkeit und Affekt
 </marginal>
 
 <marginal letter="432" page="152" line="7">
@@ -57965,7 +57969,7 @@ Brief Nr. 459
 </marginal>
 
 <marginal letter="459" page="215" line="3">
-<bzg>medius terminus</bzg> dt. Mittel
+<bzg>medius terminus</bzg> eigentlich Mittelbegriff eines Syllogismus, hier allgemeiner für Vermittlung
 </marginal>
 
 <marginal letter="459" page="215" line="9">
@@ -60471,7 +60475,7 @@ Brief Nr. 470
 </marginal>
 
 <marginal letter="470" page="260" line="15">
-<bzg>medius terminus</bzg> dt. Mittelbegriff
+<bzg>medius terminus</bzg> eigentlich Mittelbegriff eines Syllogismus, hier allgemeiner für vermittelnde Instanz
 </marginal>
 
 <marginal letter="470" page="260" line="18">
@@ -100337,7 +100341,7 @@ Brief Nr. 661
 </marginal>
 
 <marginal letter="661" page="418" line="7">
-<bzg>4.&#x202F;…&#x202F;Sceptikers</bzg> Hamanns Übersetzung eines Ausschnittes aus <link ref="hume" subref="hume-treatise" linktext="false">Humes <titel>Treatise of Human Nature</titel></link>, <wwwlink address="https://digital.lb-oldenburg.de/brandes/content/pageview/50888">Buch 1, S.&#x202F;457–474</wwwlink> in den <link ref="konigsbergsche-gelehrte-p-z" linktext="false">KGPZ</link>, Beyl. zu St.&#x202F;53 und 55, 5.&#x202F;und 12.7.1771. Der Titel in den KGPZ lautete „Nachtgedanken eines Zweiflers“, Hamann entwickelt den Titel hier weiter in Anlehnung an <link ref="rousseau" subref="rousseau-confessions" linktext="false">Rousseaus <titel>Confessions</titel></link> />, die er kürzlich las, vgl. <intlink letter="659" page="413" line="8" linktext="true" />.
+<bzg>4.&#x202F;…&#x202F;Sceptikers</bzg> Hamanns Übersetzung eines Ausschnittes aus <link ref="hume" subref="hume-treatise" linktext="false">Humes <titel>Treatise of Human Nature</titel></link>, <wwwlink address="https://digital.lb-oldenburg.de/brandes/content/pageview/50888">Buch 1, S.&#x202F;457–474</wwwlink> in den <link ref="konigsbergsche-gelehrte-p-z" linktext="false">KGPZ</link>, Beyl. zu St.&#x202F;53 und 55, 5.&#x202F;und 12.7.1771. Der Titel in den KGPZ lautete „Nachtgedanken eines Zweiflers“, Hamann entwickelt den Titel hier weiter in Anlehnung an <link ref="rousseau" subref="rousseau-confessions" linktext="false">Rousseaus <titel>Confessions</titel></link> />, die er kürzlich las (vgl. <intlink letter="659" page="413" line="8" linktext="true" />), und die ebenfalls von <link ref="schreiter-cg" linktext="false">Schreiter</link> übersetzt wurden.
 </marginal>
 
 <marginal letter="661" page="418" line="9">
@@ -101005,7 +101009,7 @@ Brief Nr. 665
 </marginal>
 
 <marginal letter="665" page="426" line="14">
-<bzg>medio termino</bzg> Mittel, vermittelnder Anlass; oder überall einfach für Handlung des Briefeschreibens?!?
+<bzg>medio termino</bzg> Mittelbegriff eines Syllogismus, hier die Annahme, dass nicht auf Briefe zu antworten bedeutet, seinen Freunden böse geworden zu sein.
 </marginal>
 
 <marginal letter="665" page="426" line="16">
@@ -101014,6 +101018,22 @@ Brief Nr. 665
 
 <marginal letter="665" page="426" line="17">
 <bzg>Me Hartknoch</bzg> <link ref="hartknoch-a" linktext="true" />
+</marginal>
+
+<marginal letter="665" page="426" line="21">
+<bzg>Buffon&#x202F;…&#x202F;Shack.</bzg> <link ref="buffon" linktext="false">Buffon</link> und <link ref="shakespeare" linktext="false">Shakespeare</link>; mglw. im Zusammenhang von Bücherkommissionen für <link ref="auerswald" linktext="false">Auerswald</link>, wie im Jahr zuvor, vgl. <intlink letter="632" page="332" line="20" linktext="true" />.
+</marginal>
+
+<marginal letter="665" page="426" line="22" sort="1">
+<bzg>Confessions des Rousseau</bzg> <link ref="rousseau" subref="rousseau-confessions" linktext="true" />; Hartknoch erwähnte wohl, dass zu Michaelis eine Übersetzung in seinem Verlag erscheinen solle.
+</marginal>
+
+<marginal letter="665" page="426" line="22" sort="2">
+<bzg>Rousseau Juge</bzg> <link ref="rousseau" subref="rousseau-dialogues" linktext="true" />; eine zeitgenössische Übersetzung erschien nie.
+</marginal>
+
+<marginal letter="665" page="426" line="29">
+<bzg>12 Sept 1782 beantw eod</bzg> 23. September (greg.), Hartknochs Antwort vom selben Tag ist nicht überliefert.
 </marginal>
 
  
