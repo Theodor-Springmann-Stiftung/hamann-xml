@@ -24245,7 +24245,7 @@ Brief Nr. 219
 </marginal>
 
 <marginal letter="219" page="128" line="30">
-<bzg>frater Pollio</bzg> <link ref="catull" subref="catull-carmina" linktext="true" /> 12,6f. Gemeint ist wohl <link ref="bode-ca" linktext="true" />, der im <link ref="hamb-correspondenten" linktext="false"><titel>Hamburgischen Correspondenten</titel></link> freundlich über die <titel>Sokratischen Denkwürdigkeiten</titel> geurteilt hatte.
+<bzg>frater Pollio</bzg> <link ref="catull" subref="catull-carmina" linktext="true" /> 12,6f. Gemeint ist wohl <link ref="bode-jjc" linktext="true" />, der im <link ref="hamb-correspondenten" linktext="false">HUC,</link> <wwwlink address="https://www.deutsche-digitale-bibliothek.de/newspaper/item/PXQSE2YUJBADNSWP3B22PNQFCCV6DVNC?issuepage=4">Nr.&#x202F;102, 25.6.1760, S.&#x202F;4</wwwlink> freundlich über die <titel>Sokratischen Denkwürdigkeiten</titel> geurteilt hatte.
 </marginal>
 
 <marginal letter="219" page="128" line="31">
@@ -51116,7 +51116,7 @@ Brief Nr. 412
 </marginal>
 
 <marginal letter="412" page="106" line="14">
-<bzg>Rec.</bzg> die Rezension von <link ref="herder" subref="herder-altesteurkunde" linktext="true" /> in <link ref="hamb-correspondenten" linktext="true" />, vgl. <intlink letter="411" page="102" line="30" linktext="true" />
+<bzg>Rec.</bzg> die Rezension von <link ref="herder" subref="herder-altesteurkunde" linktext="true" /> im <link ref="hamb-correspondenten" linktext="false">HUC</link>, vgl. <intlink letter="411" page="102" line="30" linktext="true" />
 </marginal>
 
 <marginal letter="412" page="106" line="16">
@@ -54375,7 +54375,7 @@ Brief Nr. 436
 </marginal>
 
 <marginal letter="436" page="159" line="31" sort="2">
-<bzg>Correspondenten</bzg> <link ref="hamb-correspondenten" linktext="false"><titel>Staats- und Gelehrte Zeitung des Hamburgischen unpartheyischen Correspondenten</titel>, St.&#x202F;21, 7.2.1775, S.&#x202F;4</link>
+<bzg>Correspondenten</bzg> <link ref="hamb-correspondenten" linktext="false">HUC</link>, St.&#x202F;21, 7.2.1775, S.&#x202F;4
 </marginal>
 
 <marginal letter="436" page="159" line="32">
@@ -100921,7 +100921,7 @@ Brief Nr. 665
 </marginal>
 
 <marginal letter="665" page="425" line="15">
-<bzg>Auction</bzg> von <link ref="lilienthal-th" linktext="true" />?!?
+<bzg>Auction</bzg> von <link ref="lilienthal-th" linktext="true" />, vgl. <intlink letter="666" page="428" line="29" linktext="true" />
 </marginal>
 
 <marginal letter="665" page="425" line="17">
@@ -100932,7 +100932,11 @@ Brief Nr. 665
 <bzg>1 m = 1 Düttchen</bzg> Währungsumrechnungen?!?
 </marginal>
 
-<marginal letter="665" page="425" line="21">
+<marginal letter="665" page="425" line="21" sort="1">
+<bzg>ruß. Bibl.</bzg> <link ref="bacmeister" subref="bacmeister-bibliothek" linktext="true" />
+</marginal>
+
+<marginal letter="665" page="425" line="21" sort="2">
 <bzg>Etatsrath Schrywer</bzg> <link ref="scriver" linktext="true" />
 </marginal>
 
@@ -101009,7 +101013,7 @@ Brief Nr. 665
 </marginal>
 
 <marginal letter="665" page="426" line="13">
-<bzg>ersten Jahrgang</bzg> wohl <link ref="arndt-cg" subref="arndt-neues-petersburgjournal" linktext="true" />
+<bzg>ersten Jahrgang</bzg> <link ref="arndt-cg" subref="arndt-neues-petersburgjournal" linktext="true" />, vgl. <intlink letter="666" page="428" line="30" linktext="true" />
 </marginal>
 
 <marginal letter="665" page="426" line="14">
@@ -101033,7 +101037,7 @@ Brief Nr. 665
 </marginal>
 
 <marginal letter="665" page="426" line="22" sort="2">
-<bzg>Rousseau Juge</bzg> <link ref="rousseau" subref="rousseau-dialogues" linktext="true" />; eine zeitgenössische Übersetzung erschien nie.
+<bzg>Rousseau Juge</bzg> <link ref="rousseau" subref="rousseau-dialogues" linktext="true" />; eine zeitgenössische Übersetzung erschien nie, wenngleich Hamann sie hier und in <intlink letter="666" page="428" line="17" linktext="true" /> vorschlug.
 </marginal>
 
 <marginal letter="665" page="426" line="29">
@@ -101115,7 +101119,7 @@ Brief Nr. 666
 <bzg>Holland</bzg> von <link ref="hogendorp-g" linktext="true" />, vgl. <intlink letter="664" page="423" line="12" linktext="true" />
 </marginal>
 
-<marginal letter="666" page="427" line="23">
+<marginal letter="666" page="427" line="24">
 <bzg>3 Stück seines Magazins</bzg> <link ref="reichardt-jf" subref="reichardt-kunstmagazin" linktext="true" />, Bd.&#x202F;1, St.&#x202F;3, vgl. <intlink letter="665" page="425" line="26" linktext="true" />
 </marginal>
 
@@ -101124,7 +101128,7 @@ Brief Nr. 666
 </marginal>
 
 <marginal letter="666" page="427" line="26" sort="1">
-<bzg>Rheinberg</bzg> wohl Rheinsberg, seit 1736 das Schloß des Kronprinzen, späteren Königs Friedrichs II.; die Nachrichten von Becker und überhaupt aus Amsterdam referiert H. wohl aus einem Brief Reichardts?!?
+<bzg>Rheinberg</bzg> <wwwlink address="https://www.geonames.org/2847612">Rheinsberg</wwwlink>, die Residenz <link ref="heinrich-prinz" linktext="false">Prinz Heinrichs von Preußen</link>
 </marginal>
 
 <marginal letter="666" page="427" line="26" sort="2">
@@ -101132,11 +101136,11 @@ Brief Nr. 666
 </marginal>
 
 <marginal letter="666" page="427" line="27" sort="1">
-<bzg>Seelverkäufern</bzg> ?!?
+<bzg>Seelverkäufern</bzg> Menschenhändler bzw. niederländische Matrosen-Mäkler von schlechtem Ruf, vgl. <wwwlink address="https://www.woerterbuchnetz.de/Adelung?lemid=S03704">Adelung, Bd.&#x202F;4, Sp.&#x202F;13, s.v. Seelenverkäufer</wwwlink>
 </marginal>
 
 <marginal letter="666" page="427" line="27" sort="2">
-<bzg>Liefl. Lanting</bzg> ?!?
+<bzg>Liefl. Lanting</bzg> vmtl. <link ref="lanting" linktext="true" />
 </marginal>
 
 <marginal letter="666" page="427" line="28">
@@ -101145,6 +101149,130 @@ Brief Nr. 666
 
 <marginal letter="666" page="427" line="29">
 <bzg>George</bzg> <link ref="berens-g" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="427" line="32">
+<bzg>Bibl.</bzg> vmtl. <link ref="bacmeister" subref="bacmeister-bibliothek" linktext="true" />, vgl. <intlink letter="665" page="425" line="21" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="427" line="33">
+<bzg>Wann.</bzg> <link ref="wannowski-m" linktext="true" />, zum Polnisch-Unterricht
+</marginal>
+
+<marginal letter="666" page="427" line="35">
+<bzg>Voyengelder</bzg> vgl. <intlink letter="670" page="440" line="11" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="427" line="36">
+<bzg>Emolument</bzg> Zusatzeinkünfte wie die Voyengelder
+</marginal>
+
+<marginal letter="666" page="428" line="1">
+<bzg>Chozimen Krieg</bzg> <link ref="krasicki" subref="krasicki-woyna" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="5">
+<bzg>ursprüngl. Geister</bzg> <link ref="obereit" subref="obereit-tiefdenker" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="7" sort="1">
+<bzg>Obereit</bzg> <link ref="obereit" linktext="true" />, vgl. <intlink letter="663" page="422" line="15" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="7" sort="2">
+<bzg>Natur u Heiden</bzg> <link ref="obereit" subref="obereit-natur" linktext="true" />, vgl. <wwwlink address="https://www.digitale-sammlungen.de/view/bsb11915652?page=244%2C245">1. Beytrag, S.&#x202F;241f.</wwwlink>
+</marginal>
+
+<marginal letter="666" page="428" line="8">
+<bzg>Kants Prolegomena</bzg> <link ref="kant" subref="kant-prolegomena" linktext="true" />, vgl. <intlink letter="665" page="426" line="8" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="9">
+<bzg>sammeln</bzg> Es geht wohl um Subskribenten
+</marginal>
+
+<marginal letter="666" page="428" line="10" sort="1">
+<bzg>Landsmann in Berl.</bzg> <link ref="reichardt-jf" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="10" sort="2">
+<bzg>Opp. omnia</bzg> die <link ref="hamann" subref="hamann-wannchen" linktext="false">Sammlung von Hamann-Schriften</link>, vgl. zuletzt <intlink letter="665" page="425" line="33" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="13">
+<bzg>Recension von den Sokr. Denkw.</bzg> Die Rezension der <link ref="hamann" subref="sokratischedenk" linktext="false"><titel>Sokratischen Denkwürdigkeiten</titel></link> (vmtl. von <link ref="bode-jjc" linktext="true" />) im <link ref="hamb-correspondenten" linktext="false">HUC,</link> <wwwlink address="https://www.deutsche-digitale-bibliothek.de/newspaper/item/PXQSE2YUJBADNSWP3B22PNQFCCV6DVNC?issuepage=4">Nr.&#x202F;102, 25.6.1760, S.&#x202F;4</wwwlink>, vgl. SD/W, S.&#x202F; 104–106.
+</marginal>
+
+<marginal letter="666" page="428" line="14">
+<bzg>seel. Buchholtz</bzg> <link ref="bucholtz-k-jc" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="16">
+<bzg>Neumann</bzg> <link ref="neumann-j" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="17">
+<bzg>Rousseaus Schrift</bzg> Gemeint ist <link ref="rousseau" subref="rousseau-dialogues" linktext="true" />, worauf Hamann im Zusammenhang der gerade bei Hartknoch erscheinenden Übersetzung der <link ref="rousseau" subref="rousseau-confessions" linktext="false"><titel>Confessions</titel></link> zu sprechen kam, vgl. <intlink letter="665" page="426" line="22" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="18" sort="1">
+<bzg>Bodens</bzg> <link ref="bode-jjc" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="18" sort="2">
+<bzg>Cramer&#x202F;…&#x202F;Freinshemius</bzg> <link ref="cramer-cf" linktext="true" />, der ab 1786 eine eigene Rousseau-Gesamtübersetzung herausgab, und <link ref="freinsheim" linktext="true" />, bekannt für seine lateinischen Ergänzungen bzw. Supplemente zu zwei nur unvollständig überlieferten antiken Geschichtswerken; Hamann befürchtet also ironisch eine poetisch ergänzte Rousseau-Übersetzung.
+</marginal>
+
+<marginal letter="666" page="428" line="20">
+<bzg>Original portrait von la Tour</bzg> ?!?
+</marginal>
+
+<marginal letter="666" page="428" line="21">
+<bzg>Dialogues anführt</bzg> <link ref="rousseau" subref="rousseau-dialogues" linktext="true" />, vgl. <wwwlink address="https://www.e-rara.ch/gep_r/content/zoom/2253503">Jean-Jacques Rousseau: Collection complète des œuvres de J. J. Rousseau, citoyen de Genève. Tome XI: Rousseau, juge de Jean-Jaques. Dialogues (Genève 1782), S. 174</wwwlink>
+</marginal>
+
+<marginal letter="666" page="428" line="22" sort="1">
+<bzg>demselben&#x202F;…&#x202F;Nachlaß</bzg> ?!?
+</marginal>
+
+<marginal letter="666" page="428" line="22" sort="2">
+<bzg>Auerswald</bzg> <link ref="auerswald" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="23">
+<bzg>Sh.</bzg> Es geht vmtl. um die <link ref="eschenburg" subref="eschenburg-shakespeare" linktext="false">Eschenburg’sche Übersetzung</link> der Schauspiele <link ref="shakespeare" linktext="false">Shakespeares</link>, <intlink letter="666" page="427" line="4" linktext="false">s.o.</intlink>
+</marginal>
+
+<marginal letter="666" page="428" line="27">
+<bzg>eventualiter oder conditionaliter</bzg> <intlink letter="666" page="427" line="10" linktext="false">s.o.</intlink>
+</marginal>
+
+<marginal letter="666" page="428" line="29">
+<bzg>Lilienthalschen Catalog</bzg> <link ref="lilienthal-th" linktext="true" />, vgl. <intlink letter="665" page="425" line="15" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="30">
+<bzg>Petersb. Journals</bzg> <link ref="arndt-cg" subref="arndt-neues-petersburgjournal" linktext="true" />, vgl. <intlink letter="665" page="426" line="13" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="31">
+<bzg>HE Jacobi</bzg> <link ref="jacobi-fc" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="33">
+<bzg>aus der Schweitz</bzg> von <link ref="hartknoch-j" linktext="false">Hartknochs Sohn</link>, der eine Buchhandelslehre in Zürich machte und den Hartknoch im Sommer dort besucht hatte
+</marginal>
+
+<marginal letter="666" page="428" line="34">
+<bzg>Hänschen Michel</bzg> <link ref="hamann-jm" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="428" line="37">
+<bzg>Woldenscherer</bzg> <link ref="voldenscherer" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="429" line="3">
+<bzg>beantw d 7 Oct 1782</bzg> 18. Oktober 1782, nicht überliefert
 </marginal>
 
  
