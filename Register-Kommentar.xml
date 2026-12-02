@@ -8933,7 +8933,13 @@ Vgl. über ihren Vater: Elisabeth Regina Hamann: <titel>Etwas über mich.</titel
 <subsection id="hamann-jg-genest" type="neuzeit" sort="910">
 <lemma>J.&#x202F;G. Hamann der Ältere, <titel>Genest-Übersetzung</titel></lemma>
 <eintrag>
-<titel>Herrn B. H. Brockes verdeutschte Grund-Sätze der Welt-Weisheit des Herrn Abts Genest, nebst verschiedenen eigenen theils Physicalischen, theils Moralischen Gedichten, als des Jrdischen Vergnügens in Gott Dritter Theil. nebst verschiedenen eigenen theils Physicalischen, theils Moralischen Gedichten als des Jrdischen Vergnügens in Gott Dritter Theil; zum Druck befördert von Joh. George Hamann</titel> (Hamburg: König, Richter 1730). Übersetzung einer Schrift von <link ref="genest" linktext="true" />, veröffentlicht in <link ref="brockes" subref="brockes-vergnuegen" linktext="true" />, Bd.&#x202F;3. Digitalisat 2.&#x202F;Aufl. 1730: <wwwlink address="http://diglib.hab.de/drucke/lo-677-2-1/start.htm">HAB Wolfenbüttel</wwwlink>.
+<titel>Herrn B. H. Brockes verdeutschte Grund-Sätze der Welt-Weisheit, des Herrn Abts Genest, nebst verschiedenen eigenen theils Physicalischen, theils Moralischen Gedichten, als des Jrdischen Vergnügens in Gott Dritter Theil; zum Druck befördert von Joh. George Hamann</titel> (Hamburg: König, Richter 1730). Übersetzung einer Schrift von <link ref="genest" linktext="true" />, veröffentlicht in der Reihe <link ref="brockes" subref="brockes-vergnuegen" linktext="true" />, Bd.&#x202F;3. Digitalisat 2.&#x202F;Aufl. 1730: <wwwlink address="http://diglib.hab.de/drucke/lo-677-2-1/start.htm">HAB Wolfenbüttel</wwwlink>.
+</eintrag>
+</subsection>
+<subsection id="hamann-jg-banise" type="neuzeit" sort="910">
+<lemma>J.&#x202F;G. Hamann der Ältere, <titel>Fortsetzung der Asiatischen Banise</titel></lemma>
+<eintrag>
+<titel>Fortsetzung der Asiatischen Banise, Oder des blutigen und muthigen Pegu Zweyter Theil, Nach Art Herrn Heinrich Anselm von Ziegler und Kliphausen</titel> (Leipzig: Grosse 1724). Digitalisat: <wwwlink address="http://resolver.staatsbibliothek-berlin.de/SBB00000B4F00020000">Stabi Berlin: Yu 8531</wwwlink>. Freie Weiterführung von <link ref="ziegler-kliphausen" subref="ziegler-kliphausen-banise" linktext="true" /> mit vielen Auflagen, <wwwlink address="https://nbn-resolving.org/urn:nbn:de:bvb:355-ubr06026-8">Königsberg und Leipzig 1766 die 5. Auflage</wwwlink>.
 </eintrag>
 </subsection>
 </kommentar>
@@ -24491,10 +24497,22 @@ Hamann las die Ausgabe <titel>Consultationes Zacchei christiani et Apollonii phi
 </subsection>
 </kommentar>
  
- <kommentar id="ziegler-a" type="neuzeit">
+<kommentar id="ziegler-a" type="neuzeit">
 <lemma>Adrian Ziegler</lemma>
 <eintrag>1704–1781. Vater von <link ref="kaufmann-e" linktext="true" />, Obervogt auf Schloss Hegi bei Winterthur, Schwiegervater von <link ref="kaufmann-c" linktext="true" />
 </eintrag>
+</kommentar>
+ 
+<kommentar id="ziegler-kliphausen" type="neuzeit">
+<lemma>Heinrich Anselm von Ziegler und Kliphausen</lemma>
+<eintrag>1663–1697. Schriftsteller in Sachsen, siehe <wwwlink address="https://www.deutsche-biographie.de/gnd118772902.html#adbcontent">Schmidt, Erich: Ziegler und Kliphausen, Heinrich Anshelm von, in: <titel>ADB</titel>&#x202F;45 (1900), S.&#x202F;169–173</wwwlink>.
+</eintrag>
+<subsection id="ziegler-kliphausen-banise" type="neuzeit" sort="10">
+<lemma>Ziegler und Kliphausen, <titel>Die Asiatische Banise</titel></lemma>
+<eintrag>
+<titel>Die Asiatische Banise Oder, Das blutig- doch muthige Pegu</titel> […] (Leipzig: Gleditsch 1689). Digitalisat: <wwwlink address="http://dl.ub.uni-freiburg.de/diglit/ziegler1689/0001">UB Freiburg</wwwlink>.
+</eintrag>
+</subsection>
 </kommentar>
 
 <kommentar id="ziegra" type="neuzeit">
