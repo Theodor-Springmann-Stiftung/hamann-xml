@@ -58211,7 +58211,7 @@ Brief Nr. 461
    </marginal>
 
    <marginal letter="461" page="219" line="14">
-    <bzg>ingenium sine venia</bzg> dt. Begabung ohne Nachsicht; gemeint ist, dass an Begabte besonders hohe Erwartungen gestellt werden; etwa bei <link ref="seneca" subref="seneca-epist" linktext="true" />, 114,12
+    <bzg>ingenium sine venia</bzg> Dt. Begabung ohne Nachsicht; gemeint ist, dass an Begabte besonders hohe Erwartungen gestellt werden; etwa bei <link ref="seneca" subref="seneca-epist" linktext="true" />, 114,12.
    </marginal>
 
    <marginal letter="461" page="219" line="18">
@@ -68195,16 +68195,16 @@ Brief Nr. 522
 <bzg>Wird die Welt&#x202F;…</bzg> Aus der 18. Strophe des Kirchenlieds von L. A. Gotter „Treuer Vater! deine Liebe“; vgl. <wwwlink address="https://gdz.sub.uni-goettingen.de/id/PPN856634964?tify=%7B%22pages%22%3A%5B762%2C763%5D%2C%22view%22%3A%22info%22%7D">Quandt, <titel>Neue Sammlung Alter und Neuer Lieder, S.&#x202F;748</titel></wwwlink>
 </marginal>
 
-<marginal letter="523" page="6" line="5">
+<marginal letter="523" page="6" line="5" sort="1">
     <bzg>fetten oder magern</bzg> <link ref="at-mo1" subref="at-mo1-41" linktext="false">1 Mo 41</link>
 </marginal>
 
-<marginal letter="523" page="6" line="6">
+<marginal letter="523" page="6" line="5" sort="2">
 <bzg>Geschmack an Zeichen</bzg> vgl. <intlink letter="520" page="396" line="9" linktext="true" />, zum Hintergrund bspw. <link ref="nt-mt" subref="nt-mt12" linktext="false">Mt 12,38f.</link>
 </marginal>
 
 <marginal letter="523" page="6" line="8" sort="1">
-<bzg>Gesetz&#x202F;…πραγμάτων</bzg> <link ref="nt-heb" subref="nt-heb10" linktext="false">Hebr 10,1</link>
+<bzg>Gesetz&#x202F;…&#x202F;πραγμάτων</bzg> <link ref="nt-heb" subref="nt-heb10" linktext="false">Hebr 10,1</link>
 </marginal>
 
 <marginal letter="523" page="6" line="8" sort="2">
@@ -101388,7 +101388,7 @@ Brief Nr. 667
 </marginal>
 
 <marginal letter="667" page="430" line="5" sort="2">
-<bzg>Bien&#x202F;…&#x202F;d’herbe</bzg> Dt. möge Euch der Appetit auf Gras so gut bekommen wie den Hunden; französische Übersetzung eines deutschen Sprichworts (vgl.  <wwwlink address="https://www.woerterbuchnetz.de/Adelung?lemid=H03599">Adelung, Bd.&#x202F;2, Sp.&#x202F;1318, s.v. Hund</wwwlink> bereits bei Luther, vgl. <wwwlink address="https://archive.org/details/werkekritischege20luthuoft/werkekritischege20luthuoft/page/334/mode/2up">WA 20, S.&#x202F;334</wwwlink>); gemeint ist wohl, dass Nicolai seine Herder-Polemik schlecht bekommen werde.
+<bzg>Bien&#x202F;…&#x202F;d’herbe</bzg> Dt. möge Euch der Appetit auf Gras so gut bekommen wie den Hunden; französische Übersetzung eines deutschen Sprichworts (vgl. <wwwlink address="https://www.woerterbuchnetz.de/Adelung?lemid=H03599">Adelung, Bd.&#x202F;2, Sp.&#x202F;1318, s.v. Hund</wwwlink> bereits bei Luther, vgl. <wwwlink address="https://archive.org/details/werkekritischege20luthuoft/werkekritischege20luthuoft/page/334/mode/2up">WA 20, S.&#x202F;334</wwwlink>); gemeint ist wohl, dass Nicolai seine Herder-Polemik schlecht bekommen werde.
 </marginal>
 
 <marginal letter="667" page="430" line="7" sort="1">
@@ -101420,7 +101420,11 @@ Brief Nr. 667
 </marginal>
 
 <marginal letter="667" page="430" line="16">
-<bzg>JungferHand Ihrer Postscripte</bzg> nicht ermittelt, da kaum Briefe Reichardts überliefert sind
+<bzg>JungferHand Ihrer Postscripte</bzg> nicht ermittelt, vgl. <intlink letter="668" page="431" line="14" linktext="true" />
+</marginal>
+
+<marginal letter="667" page="430" line="18">
+<bzg>Bogen Ihrer Geige</bzg> nach Reichardts eigentlicher Profession als Musiker; zur Erklärung des scherzhaften Vorwurfes vgl. <intlink letter="668" page="433" line="16" linktext="true" />.
 </marginal>
 
 <marginal letter="667" page="430" line="19">
@@ -101507,7 +101511,7 @@ Brief Nr. 668
 </marginal>
 
 <marginal letter="668" page="431" line="28">
-<bzg>weher that&#x202F;…&#x202F;merken laßen</bzg> Hamann führte damals seine finanzielle Situation an, die ihm kaum ermögliche, seine Kinder erziehen zu lassen, vgl. <intlink letter="657" page="408" line="26" linktext="true" />. Sie hatte sich seither durch die drohende Streichung der Voyengelder merklich verschärft (vgl. <intlink letter="666" page="427" line="35" linktext="true" />), was deutlich zum Affekt in <intlink letter="667" page="429" line="5" linktext="false">HKB 667</intlink> beigetragen haben dürfte, auch wenn Hamann es nicht erwähnt.
+<bzg>weher that&#x202F;…&#x202F;merken laßen</bzg> Hamann führte damals seine finanzielle Situation an, die ihm kaum ermögliche, seine Kinder erziehen zu lassen, vgl. <intlink letter="657" page="408" line="26" linktext="true" />. Sie hatte sich seither durch die drohende Streichung der Voyengelder merklich verschärft (vgl. <intlink letter="666" page="427" line="35" linktext="true" /> und <intlink letter="668" page="434" line="7" linktext="false">unten</intlink>), was deutlich zum Affekt in <intlink letter="667" page="429" line="5" linktext="false">HKB 667</intlink> beigetragen haben dürfte, auch wenn Hamann es nicht erwähnt.
 </marginal>
 
 <marginal letter="668" page="431" line="30">
@@ -101539,11 +101543,11 @@ Brief Nr. 668
 </marginal>
 
 <marginal letter="668" page="432" line="3">
-<bzg>Gerader freyer Tadel</bzg> Vmtl. ein direktes Zitat aus Reichardts (nicht überliefertem) irritiertem Antwortschreiben auf <intlink letter="667" page="429" line="5" linktext="false">HKB 667</intlink>, wo er ‚geraden, freien Tadel‘ anstatt der stilisiert wirkenden launigen Bocksprünge und Flüche aus der <titel>Asiatischen Banise</titel> in Hamanns Brief forderte.
+<bzg>Gerader freyer Tadel</bzg> Vmtl. ein Zitat aus Reichardts (nicht überliefertem) irritiertem Antwortschreiben auf <intlink letter="667" page="429" line="5" linktext="false">HKB 667</intlink>, wo er ‚geraden, freien Tadel‘ anstatt der stilisiert wirkenden launigen Bocksprünge und Flüche aus der <titel>Asiatischen Banise</titel> in Hamanns Brief forderte.
 </marginal>
 
 <marginal letter="668" page="432" line="4" sort="1">
-<bzg>gerade Linien</bzg> Verweis auf <link ref="hogarth" linktext="false">Hogarths</link> einflussreiche Linientheorie, vgl. seine Polemik gegen die geraden Linien in der Vorrede von <link ref="hogarth" subref="hogarth-zergliederung" linktext="false"><titel>The analysis of beauty</titel></link> /> (Übers., [<wwwlink address="https://nbn-resolving.org/urn:nbn:de:gbv:3:1-305368-p0022-5">S.&#x202F;18</wwwlink>]): „Es giebt auch starke Vorurtheile für die geraden Linien, als ob sie die wahre Schönheit der menschlichen Gestalt, in welcher sie niemals sollten zu sehen seyn, ausmachten. Ein mittelmäßiger Kenner glaubt, kein Seitengesicht ist schön ohne eine sehr gerade Nase, und wenn die Stirne mit derselben gerade fortläuft, so denkt er, es ist noch erhabener.“
+<bzg>gerade Linien</bzg> Verweis auf <link ref="hogarth" linktext="false">Hogarths</link> einflussreiche Linientheorie, vgl. <intlink letter="668" page="434" line="19" linktext="false">unten</intlink> und seine Polemik gegen die geraden Linien in der Vorrede von <link ref="hogarth" subref="hogarth-zergliederung" linktext="false"><titel>The analysis of beauty</titel></link> (Übers., [<wwwlink address="https://nbn-resolving.org/urn:nbn:de:gbv:3:1-305368-p0022-5">S.&#x202F;18</wwwlink>]): „Es giebt auch starke Vorurtheile für die geraden Linien, als ob sie die wahre Schönheit der menschlichen Gestalt, in welcher sie niemals sollten zu sehen seyn, ausmachten. Ein mittelmäßiger Kenner glaubt, kein Seitengesicht ist schön ohne eine sehr gerade Nase, und wenn die Stirne mit derselben gerade fortläuft, so denkt er, es ist noch erhabener.“
 </marginal>
 
 <marginal letter="668" page="432" line="4" sort="2">
@@ -101555,7 +101559,7 @@ Brief Nr. 668
 </marginal>
 
 <marginal letter="668" page="432" line="6">
-<bzg>deutschen Brief an mich</bzg> Hamann schrieb im vorherigen Brief zwei Mal, der Brief Schmohls sei an ihn gerichtet gewesen, vgl. <intlink letter="667" page="429" line="5" linktext="true" /> und <intlink letter="667" page="429" line="9" linktext="true" />. Vmtl. war der Brief aber an Reichardt oder an beide gerichtet und Hamann hoffte nur, dass Reichardt ihn teilen werde, wie es zuvor Praxis zwischen ihnen war.
+<bzg>deutschen Brief an mich</bzg> Hamann schrieb im vorherigen Brief zwei Mal, der Brief Schmohls sei an ihn gerichtet gewesen, vgl. <intlink letter="667" page="429" line="5" linktext="true" /> und <intlink letter="667" page="429" line="9" linktext="true" />. Vmtl. war der Brief aber an Reichardt oder an beide gerichtet und Hamann hoffte nur, dass Reichardt ihn teilen werde, wie es zuvor Praxis zwischen ihnen war, besonders, weil er sich Erklärungen zu dem ‚englischen Brief‘ mit den Anmerkungen erhoffte, vgl. <intlink letter="667" page="430" line="14" linktext="true" /> und <intlink letter="668" page="433" line="7" linktext="false">unten</intlink>.
 </marginal>
 
 <marginal letter="668" page="432" line="8">
@@ -101563,23 +101567,175 @@ Brief Nr. 668
 </marginal>
 
 <marginal letter="668" page="432" line="9">
-<bzg>Censur&#x202F;…&#x202F;Tolerantzprediger</bzg> 
+<bzg>Censur&#x202F;…&#x202F;Tolerantzprediger</bzg> Wie etwa Nicolai 1780 in der <wwwlink address="http://resolver.staatsbibliothek-berlin.de/SBB00003C2700000000"><titel>bescheidenen und freymüthigen Erklärung an das Deutsche Publikum betreffend das Verbot der allgemeinen deutschen Bibliothek und vieler sonst allgemein erlaubten Bücher in den Kaiserl. Königl. Erblanden</titel></wwwlink> (Auch in der <wwwlink address="https://www.digitale-sammlungen.de/view/bsb10932674?page=16%2C17">Vorrede zum Anhang der ADB 25–36, Abt.&#x202F;6</wwwlink>): Reichardt verfahre gegenüber Hamann nach denselben paternalistischen Grundsätzen, die seine Berliner Freunde bei der obrigkeitlichen Zensur bekämpfen.
 </marginal>
 
 <marginal letter="668" page="432" line="10">
-<bzg>altum silentium</bzg> 
+<bzg>altum silentium</bzg> tiefes schweigen, <link ref="vergil" subref="vergil-aeneis" linktext="true" />, 10,63
 </marginal>
 
 <marginal letter="668" page="432" line="11">
-<bzg>peremtorisches factum</bzg> 
+<bzg>peremtorisches factum</bzg> im Sinne von endgültige Begebenheit, unwiderrufliche Handlung (rechtssprachlich)
 </marginal>
 
 <marginal letter="668" page="432" line="13">
-<bzg>Sünde gegen den Geist der Freundschaft</bzg> 
+<bzg>Sünde gegen den Geist der Freundschaft</bzg> <link ref="nt-mt" subref="nt-mt12" linktext="false">Mt 12,31</link>, bezogen auf die Freundschaft
+</marginal>
+
+<marginal letter="668" page="432" line="14">
+<bzg>einen&#x202F;…&#x202F;andern</bzg> Der ‚eine‘ bezieht sich auf Hamann oder Reichardt, der ‚andere‘ auf Schmohl.
 </marginal>
 
 <marginal letter="668" page="432" line="16">
-<bzg>Homo sum</bzg> 
+<bzg>Homo sum</bzg> nach <link ref="terenz" subref="terenz-heaut" linktext="true" />, 77 („Mensch bin ich, nichts Menschliches achte ich als fremd“)
+</marginal>
+
+<marginal letter="668" page="432" line="19">
+<bzg>Affect geschrieben&#x202F;…&#x202F;Affect zerrißen</bzg> Schmohls ‚deutschen Brief‘
+</marginal>
+
+<marginal letter="668" page="432" line="23">
+<bzg>qualis Rex, talis grex</bzg> Wie der König, so die Herde, mittellateinisches Sprichwort
+</marginal>
+
+<marginal letter="668" page="432" line="24" sort="1">
+<bzg>Philipp&#x202F;…&#x202F;großen</bzg> <link ref="philipp-iv" linktext="true" />, auf dessen Betreiben hin von 1307–1312 der Templerorden angeklagt, aufgelöst und viele Templer verbrannt wurden.
+</marginal>
+
+<marginal letter="668" page="432" line="24" sort="2">
+<bzg>Nicolai den großen</bzg> <link ref="nicolai" linktext="true" />, nach dem Beinamen <link ref="friedrich-II" linktext="false">Friedrichs II.</link>
+</marginal>
+
+<marginal letter="668" page="432" line="25">
+<bzg>gerade Linien&#x202F;…&#x202F;gerade Fläche</bzg> im Sinne einer Grundlage für den ‚geraden, freyen Tadel‘, in Weiterführung der an Hogarth angelehnten Metaphorik, <intlink letter="668" page="432" line="4" linktext="false">s.o.</intlink>
+</marginal>
+
+<marginal letter="668" page="432" line="28">
+<bzg>magna venia&#x202F;…&#x202F;ingenium</bzg> Große Nachsicht; Übertragung von <link ref="seneca" subref="seneca-epist" linktext="true" />, 114,12 (vgl. <intlink letter="461" page="219" line="14" linktext="true" />, hier auch mit 114,4 im Hintergrund) auf die Freundschaft.
+</marginal>
+
+<marginal letter="668" page="432" line="29">
+<bzg>Scimus&#x202F;…&#x202F;vicissim</bzg> <link ref="horaz" subref="horaz-poetica" linktext="true" />, 11, dt. das weiß ich, und auf diese Lizenz erheben wir Anspruch und gewähren sie uns gegenseitig.
+</marginal>
+
+<marginal letter="668" page="432" line="37">
+<bzg>beyden Brüder</bzg> <link ref="hogendorp-g" linktext="false">Gijsbert</link> und <link ref="hogendorp" linktext="true" />
+</marginal>
+
+<marginal letter="668" page="433" line="4">
+<bzg>Wunsch des Vetters</bzg> <link ref="schmohl" linktext="false">Schmohls</link>, nicht ermittelt
+</marginal>
+
+<marginal letter="668" page="433" line="6">
+<bzg>kleine Alteration</bzg> Schreck, Bestürzung, vgl. <wwwlink address="https://www.woerterbuchnetz.de/GWB?lemid=A02268">Goethe-Wörterbuch, Bd.&#x202F;1, Sp.&#x202F;426, s.v. Alteration</wwwlink>
+</marginal>
+
+<marginal letter="668" page="433" line="7">
+<bzg>künftig&#x202F;…&#x202F;Briefes</bzg> Hamann sandte die Abschrift Anfang November über Dorow an Reichardt, nicht überliefert, vgl. <intlink letter="672" page="449" line="10" linktext="true" />
+</marginal>
+
+<marginal letter="668" page="433" line="10">
+<bzg>nicht rückwärts</bzg> vgl. <intlink letter="667" page="429" line="19" linktext="true" />
+</marginal>
+
+<marginal letter="668" page="433" line="11">
+<bzg>Ersatz durch Ihren Einschluß</bzg> ein in Reichardts vorausgegangenen Brief von Mitte/Ende Oktober eingelegtes Schreiben, mglw. von Schmohl
+</marginal>
+
+<marginal letter="668" page="433" line="12">
+<bzg>zeichendeuterischen Einbildungskraft</bzg> vgl. <intlink letter="523" page="6" line="5" linktext="true" />
+</marginal>
+
+<marginal letter="668" page="433" line="14">
+<bzg>Scherz wegen der Nachschrift</bzg> vgl. <intlink letter="667" page="430" line="16" linktext="true" /> 
+</marginal>
+
+<marginal letter="668" page="433" line="15">
+<bzg>Jonathan</bzg> Reichardts nicht bekannter Freund (und offenbar Hausgenosse), vgl. <intlink letter="667" page="429" line="28" linktext="true" />
+</marginal>
+
+<marginal letter="668" page="433" line="16">
+<bzg>schmierende Faust&#x202F;…&#x202F;flüchtigen Bogenzug</bzg> Hamanns eigene undeutliche Handschrift im Gegensatz zu Reichardts „mit dem Bogen Ihrer Geige“ geschriebenen Briefen, vgl. <intlink letter="667" page="430" line="18" linktext="true" />.
+</marginal>
+
+<marginal letter="668" page="433" line="18">
+<bzg>Dorow</bzg> <link ref="dorow-jf" linktext="true" />
+</marginal>
+
+<marginal letter="668" page="433" line="19">
+<bzg>Reliquie vom 15 Jul.</bzg> vmtl. der ‚englische Brief‘ Schmohls (nicht überliefert)
+</marginal>
+
+<marginal letter="668" page="433" line="21">
+<bzg>Forsan&#x202F;…&#x202F;iuuabit</bzg> dt., wir werden vielleicht auch an dies einst gern uns erinnern; <link ref="vergil" subref="vergil-aeneis" linktext="true" />, 1,203
+</marginal>
+
+<marginal letter="668" page="433" line="22">
+<bzg>Beyde&#x202F;…&#x202F;andern</bzg> wohl Hamann und Reichardt (oder auch Schmohl), vgl. <intlink letter="668" page="432" line="14" linktext="false">oben</intlink>
+</marginal>
+
+<marginal letter="668" page="433" line="28">
+<bzg>Wallfahrt</bzg> Schmohls Amerika-Überfahrt, an der Reichardt wie Hamann innigen Anteil nahmen und Beihilfe leisteten.
+</marginal>
+
+<marginal letter="668" page="433" line="29">
+<bzg>Periissem nisi periissem</bzg> dt. ich wäre verloren, wenn ich nicht verloren wäre; nach dem Ausspruch des verbannten Themistokles, als er in der Fremde sein Glück findet (wie Hamann es auch Schmohl wünscht); <link ref="plutarch" subref="plut-vit" linktext="true" />, <titel>Themistocles</titel> 29.
+</marginal>
+
+<marginal letter="668" page="433" line="30">
+<bzg>Schaustück</bzg> im Sinne von seltener Schaumünze bzw. Medaille, für die besondere Prägung seines Lebenswegs
+</marginal>
+
+<marginal letter="668" page="433" line="32">
+<bzg>Namensvetter den Agagiter</bzg> Hamanns biblischer Namensvetter in <link ref="at-est" subref="at-est3" linktext="false">Est 3,1–10</link>
+</marginal>
+
+<marginal letter="668" page="433" line="34">
+<bzg>Nachricht seiner Abreise</bzg> zu den letzten Nachrichten über Schmohls bevorstehende Abreise vgl. <intlink letter="666" page="427" line="26" linktext="true" />; Mitte November berichtet Reichardt, dass Schmohl bereits auf offener See sei, vgl. <intlink letter="674" page="453" line="32" linktext="true" />
+</marginal>
+
+<marginal letter="668" page="433" line="37" sort="1">
+<bzg>Deipnosophisten</bzg> <link ref="raynal" linktext="false">Raynal</link>, als Gastmahlsgelehrter, nach dem Titel von <link ref="athenaios" subref="athenaios-deipnosophistae" linktext="false">Athenaios’ <titel>Deipnosophistae</titel></link>
+</marginal>
+
+<marginal letter="668" page="433" line="37" sort="2">
+<bzg>Athenäus Bücher </bzg> <link ref="athenaios" linktext="true" /> verfasste seine <titel>Deipnosophistae</titel> in 15 Büchern.
+</marginal>
+
+<marginal letter="668" page="434" line="1">
+<bzg>Mangelsdorf</bzg> <link ref="mangelsdorf" linktext="true" />
+</marginal>
+
+<marginal letter="668" page="434" line="2">
+<bzg>D. Köhler</bzg> <link ref="kohler" linktext="true" />
+</marginal>
+
+<marginal letter="668" page="434" line="3">
+<bzg>reichen Fräuleins</bzg> nicht ermittelt, vgl. <intlink letter="887" page="115" line="2" linktext="true" />
+</marginal>
+
+<marginal letter="668" page="434" line="4">
+<bzg>Professeur Toupet</bzg> <link ref="toupet" linktext="true" />, vgl. <intlink letter="676" page="458" line="2" linktext="true" />
+</marginal>
+
+<marginal letter="668" page="434" line="7">
+<bzg>Voyengelder&#x202F;…&#x202F;eingezogen</bzg> vgl. <intlink letter="670" page="440" line="11" linktext="true" />
+</marginal>
+
+<marginal letter="668" page="434" line="8">
+<bzg>Pereat&#x202F;…&#x202F;mundus</bzg> Dt. möge die Gerechtigkeit zugrunde gehen und die Welt wird gerettet werden; Umkehrung des bekannten Sprichworts „fiat iustitia et pereat mundus“. – Hamann formuliert die zynische Maxime der Staatsräson als Devise bei der Streichung der Voyengelder und konfrontiert <link ref="friedrich-II" linktext="false">Friedrich II.</link> im folgenden Zitat mit seinen eigenen Staatsidealen.
+</marginal>
+
+<marginal letter="668" page="434" line="9">
+<bzg>La virtù&#x202F;…&#x202F;perfidie</bzg> aus <link ref="friedrich-II" subref="fr-antimachiavell" linktext="true" />, <wwwlink address="https://www.e-rara.ch/zuz/content/zoom/14519788">S.&#x202F;38</wwwlink>: „Les Italiens appellent la Musique, la Peinture, la Géometrie, la virtu; mais la virtu chez Machiavel, c’est la perfidie.“ 
+</marginal>
+
+<marginal letter="668" page="434" line="10" sort="1">
+<bzg>Abts</bzg> <link ref="raynal" linktext="false">Raynal</link>
+</marginal>
+
+<marginal letter="668" page="434" line="10" sort="2">
+<bzg>F-läuse seines Geschlechts</bzg> Die französischen Finanzverwalter Friedrichs II.; „F-läuse“ steht mglw. für ‚Filzläuse‘ (mit obszönem Beiklang), vgl. <wwwlink address="https://www.woerterbuchnetz.de/Adelung?lemid=F01366">Adelung, Bd.&#x202F;2, Sp.&#x202F;153, s.v. Filzlaus</wwwlink>.
 </marginal>
 
  

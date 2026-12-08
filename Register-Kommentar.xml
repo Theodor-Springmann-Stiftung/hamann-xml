@@ -6742,7 +6742,7 @@ Zu den von ihm erlassenen Verordnungen, Edicten etc. vgl. die chronolische Samml
 </subsection>
 <subsection id="fr-antimachiavell" type="neuzeit" sort="20">
 <lemma>Friedrich II., <titel>Antimachiavell</titel></lemma>
-<eintrag><titel>Antimachiavell ou Essai de Critiques sur le Prince de Machiavel, publié par Mr. de <link ref="voltaire" linktext="false">Voltaire</link></titel> (Den Haag 1740).</eintrag>
+<eintrag><titel>Antimachiavell ou Essai de Critiques sur le Prince de Machiavel, publié par Mr. de <link ref="voltaire" linktext="false">Voltaire</link></titel> (Den Haag 1740). Digitalisat: <wwwlink address="https://doi.org/10.3931/e-rara-53038">ZB Zürich: 25.370</wwwlink>.</eintrag>
 </subsection>
 <subsection id="fr-lettres" type="neuzeit" sort="30">
 <lemma>Friedrich II., <titel>Lettres Au Public</titel></lemma>
@@ -10583,7 +10583,7 @@ Zu seiner Tätigkeit als dirigierender Bürgermeister von Königsberg vgl. <link
 <subsection id="hogarth-zergliederung" type="neuzeit" sort="20">
 <lemma>Hogarth, <titel>The analysis of beauty</titel></lemma>
 <eintrag>
-<titel>The analysis of beauty. Written with a view of fixing the fluctuating ideas of taste</titel> (London 1753).<line type="break" />
+<titel>The analysis of beauty. Written with a view of fixing the fluctuating ideas of taste</titel> (London 1753). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10222553-6">BSB München: 4 Art. 349 i</wwwlink>.<line type="break" />
 Übers.: <titel>Zergliederung der Schönheit, die schwankenden Begriffe von dem Geschmack festzusetzen, geschrieben von Wilhelm Hogarth. Aus dem Englischen übersetzt von <link ref="mylius" linktext="true" /></titel> (hg. von <link ref="lessing" linktext="true" />) (Berlin, Potsdam: Voß 1754) [<link ref="hamann" subref="hamann-biga" linktext="false">Biga</link>&#x202F;131/28: „W. Hogarths Zergliederung der Schönheit, Berl. 754“]. Digitalisat: <wwwlink address="http://nbn-resolving.de/urn:nbn:de:gbv:3:1-305368">ULB Halle: EA 2793</wwwlink>.
 </eintrag>
 </subsection>
@@ -14575,6 +14575,12 @@ In der <link ref="hamann" subref="h-dangeuil" linktext="false"><titel>Beylage zu
 </subsection>
 </kommentar>
 
+<kommentar id="mangelsdorf" type="neuzeit">
+<lemma>Carl Ehregott Mangelsdorf</lemma>
+<eintrag>1748–1802. Ab 1782 Professor der Geschichte und Beredsamkeit in Königsberg, siehe <wwwlink address="https://d-nb.info/gnd/129926647">GND</wwwlink>.
+</eintrag>
+</kommentar>
+
 <kommentar id="manilius" type="neuzeit">
 <lemma>Marcus Manilius</lemma>
 <eintrag>1. Jahrhundert. Römischer Astronom.
@@ -17524,6 +17530,11 @@ Phaedrus, <titel>fabulae</titel></eintrag>
 <eintrag>
 <titel>L’Analyze des échecs, contenant une nouvelle méthode pour apprendre en peu de tems se perfectioner dans se noble jeu</titel> (London 1749) (N&#xA0;V S.&#x202F;151/34: London 1752).</eintrag>
 </subsection>
+</kommentar>
+
+<kommentar id="philipp-iv" type="neuzeit">
+<lemma>Philipp IV.</lemma>
+<eintrag>1268–1314. König von Frankreich, löste den Templerorden auf.</eintrag>
 </kommentar>
 
 <kommentar id="philippi-ja" type="neuzeit">
@@ -22360,6 +22371,12 @@ Dt. Übers. zitiert nach: Dietrich Klose und Peter Steinmetz (Übers.), <titel>C
 <kommentar id="tottien-sg" type="neuzeit">
 <lemma>Sophia Giesberta Tottien</lemma>
 <eintrag>1741–1804. Ehefrau von <link ref="tottien-ca" linktext="true" />.</eintrag>
+</kommentar>
+
+<kommentar id="toupet" type="neuzeit">
+<lemma>Professeur Toupet</lemma>
+<eintrag>1782 Französischlehrer in Königsberg, vgl. <intlink letter="676" page="458" line="2" linktext="true" />.
+</eintrag>
 </kommentar>
 
 <kommentar id="touron" type="neuzeit">
