@@ -46604,7 +46604,7 @@ Brief Nr. 383
 </marginal>
 
 <marginal letter="383" page="33" line="17" sort="2">
-<bzg>non possum dicere quare?</bzg> dt. ich kann nicht sagen, warum?
+<bzg>non possum dicere quare?</bzg> dt. Ich kann nicht sagen, warum? (<link ref="martial" linktext="true" />, Epigramme, 1,32)
 </marginal>
 
 <marginal letter="383" page="33" line="18">
@@ -99737,7 +99737,7 @@ Antwort auf einen nicht überlieferten Brief Reichardts, Hamanns letzter Brief a
 </marginal>
 
 <marginal letter="657" page="410" line="11">
-<bzg>Abschrift von der Penzelin Briefe</bzg> Die Abschrift des Briefes von <link ref="penzel-ms" linktext="true" /> an ihren Bruder von 1777; zuerst abgedruckt (aus Hamanns Handschrift) in den <wwwlink address="https://books.google.de/books?id=JT5aAAAAcAAJ&#x26;hl=de&#x26;pg=PA33"><titel>Blättern für literarische Unterhaltung</titel> (Leipzig 1837), Nr. 9–10, S.&#x202F;33–35 und 37–39</wwwlink>.
+<bzg>Abschrift von der Penzelin Briefe</bzg> Die Abschrift des Briefes von <link ref="penzel-ms" linktext="true" /> an ihren Bruder von 1777; zuerst abgedruckt (aus Hamanns Handschrift) erst in den <wwwlink address="https://books.google.de/books?id=JT5aAAAAcAAJ&#x26;hl=de&#x26;pg=PA33"><titel>Blättern für literarische Unterhaltung</titel> (Leipzig 1837), Nr. 9–10, S.&#x202F;33–35 und 37–39</wwwlink>.
 </marginal>
 
 <marginal letter="657" page="410" line="13">
@@ -101843,7 +101843,7 @@ Brief Nr. 668
 </marginal>
 
 <marginal letter="668" page="435" line="33">
-<bzg>gl. nach Curland</bzg> 1765, gleich nach <wwwlink address="https://www.geonames.org/459279">Mitau</wwwlink> in Kurland zu <link ref="tottien" linktext="true" />. Hamann hielt sich indessen nach seiner Rückreise aus Frankfurt Ende September 1764 (vgl. <intlink letter="273" page="268" line="20" linktext="true" />) bis zur Abreise nach Mitau im Juni 1765 (vgl. <intlink letter="303" page="337" line="6" linktext="true" />) in Königsberg auf.
+<bzg>gl. nach Curland</bzg> 1765, gleich nach <wwwlink address="https://www.geonames.org/459279">Mitau</wwwlink> in Kurland zu <link ref="tottien-ca" linktext="true" />. Hamann hielt sich indessen nach seiner Rückreise aus Frankfurt Ende September 1764 (vgl. <intlink letter="273" page="268" line="20" linktext="true" />) bis zur Abreise nach Mitau im Juni 1765 (vgl. <intlink letter="303" page="337" line="6" linktext="true" />) in Königsberg auf.
 </marginal>
 
 <marginal letter="668" page="435" line="35">
@@ -101915,42 +101915,50 @@ Brief Nr. 668
 </marginal>
 
 <marginal letter="668" page="437" line="6">
-<bzg>Hänschen&#x202F;…&#x202F;Auction</bzg> 
+<bzg>Hänschen&#x202F;…&#x202F;Auction</bzg> <link ref="hamann-jm" linktext="true" />, an der Auktion der Bibliothek von <link ref="lilienthal-th" linktext="true" /> für <link ref="hartknoch" linktext="false">Hartknoch</link>
+</marginal>
+
+<marginal letter="668" page="437" line="7">
+<bzg>bewußten Maculatur</bzg> vgl. <intlink letter="670" page="445" line="1" linktext="true" />
 </marginal>
 
 <marginal letter="668" page="437" line="9">
-<bzg>Lombrefreundes</bzg> 
+<bzg>Lombrefreundes</bzg> <link ref="karstens-jn" linktext="true" />, mit dem Hamann bei seinen Besuchen in Lübeck wohl l’hombre (das Kartenspiel) spielte
 </marginal>
 
 <marginal letter="668" page="437" line="11">
-<bzg>engl. Copie</bzg> 
+<bzg>engl. Copie u letzte Einl.</bzg> <link ref="schmohl" linktext="false">Schmohls</link> ‚englischer Brief‘ und die nicht bekannte Einlage in Reichardts letztem Brief, von denen Hamann Abschriften zurückzusenden versprach, <intlink letter="668" page="433" line="7" linktext="false">s.o.</intlink>
 </marginal>
 
 <marginal letter="668" page="437" line="12">
-<bzg>Mlle P. Brief</bzg> 
+<bzg>Mlle P. Brief</bzg> der Brief von <link ref="penzel-ms" linktext="true" /> in Hamanns Abschrift, die er zuletzt mitsandte, vgl. <intlink letter="657" page="410" line="11" linktext="true" />
 </marginal>
 
 <marginal letter="668" page="437" line="15" sort="1">
-<bzg>Ihre liebe Frau</bzg> 
+<bzg>Ihre liebe Frau</bzg> <link ref="reichardt-jul" linktext="true" />
 </marginal>
 
 <marginal letter="668" page="437" line="15" sort="2">
-<bzg>Geh. Rath Jonathan</bzg> 
+<bzg>Geh. Rath Jonathan</bzg> Reichardts nicht bekannter Freund (und offenbar Hausgenosse), nach <link ref="at-sam1" subref="at-sam1-18" linktext="false">1 Sam 18,1</link>, vgl. etwa <intlink letter="657" page="410" line="25" linktext="true" />
 </marginal>
 
-<marginal letter="668" page="437" line="16" sort="1">
-<bzg>Macte&#x202F;…&#x202F;Catonis</bzg> 
+<marginal letter="668" page="437" line="16">
+<bzg>Macte&#x202F;…&#x202F;Catonis</bzg> <link ref="horaz" subref="horaz-saturae" linktext="true" />, 1,31f., dt. „sei geehrt für deine Mannestugend, lautete der göttliche Weisheitsspruch Catos“ (an jemanden gerichtete, der gerade aus dem Bordell kam).
 </marginal>
 
-<marginal letter="668" page="437" line="16" sort="2">
-<bzg>Vetters</bzg> 
+<marginal letter="668" page="437" line="20">
+<bzg>Malhommerie</bzg> Gemeint ist die Stelle in <link ref="nicolai" subref="nicolai-tempelherrenorden" linktext="true" />, <wwwlink address="https://www.digitale-sammlungen.de/view/bsb10726357?page=88%2C89">2.&#x202F;Aufl., Bd.&#x202F;2, S.&#x202F;82f.</wwwlink>, in der er Herder, wegen eines angeblich entscheidenden Fehlers in einem Zitat, ‚vorsätzlichen Betrug oder unverzeihliche Nachlässigkeit‘ vorwirft (vgl. die Stelle in den <link ref="herder" subref="herder-tempelherrenorden" linktext="false"><titel>Historischen Zweifeln</titel></link>, <wwwlink address="https://www.digitale-sammlungen.de/view/bsb10617983?page=268%2C269">S.&#x202F;254</wwwlink>). – Das monierte Zitat befindet sich im 9. Artikel der Anschuldigungen gegen die Templer in den <titel>Grandes chroniques de France</titel>. Herder gibt als Referenz den Auszug in der <link ref="dupuy" linktext="false">Dupuy-Ausgabe</link> <wwwlink address="https://www.digitale-sammlungen.de/view/bsb10455611?page=40%2C41">Brüssel 1713, Bd.&#x202F;1, S.&#x202F;26</wwwlink> an, und zitiert korrekt „mahommerie“. Nicolai benutzte wohl die Neuausgabe Brüssel 1751, wo sich der Auszug auf <wwwlink address="https://www.digitale-sammlungen.de/view/bsb10362134?page=40%2C41">S.&#x202F;23</wwwlink> findet, mit der folgenreichen Abweichung „malhommerie“. Obwohl selbst die Herder-Literatur des 19. Jh. Nicolais Vorwurf ungeprüft übernahm (vgl. etwa <wwwlink address="https://gallica.bnf.fr/ark:/12148/bpt6k656660/f180.item">Haym: <titel>Herder nach seinem Leben und seinen Werken dargestellt,</titel> Bd.&#x202F;2, S.&#x202F;161</wwwlink>), edieren neuere kritische Ausgabe der <titel>Grandes chroniques de France</titel> tatsächlich „mahommerie“, vgl. etwa <wwwlink address="fr.wikisource.org/wiki/Page:Viard_-_Grandes_chroniques_de_France_-_Tome_8.djvu/307">Viard 1934, Bd.&#x202F;8, S.&#x202F;307</wwwlink>.
 </marginal>
 
-<marginal letter="668" page="437" line="">
-<bzg>Malhommerie</bzg> 
+<marginal letter="668" page="437" line="21" sort="1">
+<bzg>machomerie</bzg> „Mahomeria“ und „Machomeria“ waren noch im zeitgenössischen Sprachgebrauch Varianten, vgl. etwa <wwwlink address="https://www.digitale-sammlungen.de/view/bsb11912143?page=92%2C93">Du Cange: <titel>Glossarium ad scriptores mediae et infimae latinitatis,</titel> Bd.&#x202F;2,2, Sp.&#x202F;181</wwwlink>.
 </marginal>
 
- 
+<marginal letter="668" page="437" line="21" sort="2">
+<bzg>nondum possum dicere: quare?</bzg> Dt. noch kann ich nicht sagen, warum (nach <link ref="martial" linktext="true" />, Epigramme, 1,32)
+</marginal>
+
+   
 
 </marginalien>
 </data>
