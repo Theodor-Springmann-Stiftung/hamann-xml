@@ -101151,7 +101151,11 @@ Brief Nr. 666
 <bzg>George</bzg> <link ref="berens-g" linktext="true" />
 </marginal>
 
-<marginal letter="666" page="427" line="32">
+<marginal letter="666" page="427" line="32" sort="1">
+<bzg>Hänschen</bzg> <link ref="hamann-jm" linktext="true" />
+</marginal>
+
+<marginal letter="666" page="427" line="32" sort="2">
 <bzg>Bibl.</bzg> vmtl. <link ref="bacmeister" subref="bacmeister-bibliothek" linktext="true" />, vgl. <intlink letter="665" page="425" line="21" linktext="true" />
 </marginal>
 
@@ -102088,8 +102092,36 @@ Brief Nr. 670
 <bzg>Gemme</bzg> das ovale Porträtrelief Kants von <link ref="collin" linktext="true" />
 </marginal>
 
-<marginal letter="670" page="439" line="670">
-<bzg></bzg> vgl. <wwwlink address="https://www.woerterbuchnetz.de/Adelung?lemid=T00477">Adelung, Bd.&#x202F;4, Sp.&#x202F;571, s.v. Theerwasser</wwwlink>, eine <link ref="berkeley" linktext="true" /> populär gemachte Trinkkur
+<marginal letter="670" page="439" line="32">
+<bzg>Theerwaßer Cur</bzg> vgl. <wwwlink address="https://www.woerterbuchnetz.de/Adelung?lemid=T00477">Adelung, Bd.&#x202F;4, Sp.&#x202F;571, s.v. Theerwasser</wwwlink>, eine <link ref="berkeley" linktext="true" /> populär gemachte Trinkkur
+</marginal>
+
+<marginal letter="670" page="439" line="34">
+<bzg>Band&#x202F;…&#x202F;Schriften</bzg> nicht ermittelt, vmtl. von Berkeley
+</marginal>
+
+<marginal letter="670" page="440" line="440">
+<bzg>Dimsdale&#x202F;…&#x202F;übersetzen</bzg> Es geht wohl um ein Übersetzungsprojekt von <link ref="dimsdale" subref="dimsdale-inoculation" linktext="false">Thomas Dimsdales 1781 erschienenen <titel>Tracts on inoculation</titel></link>, das Hartknoch im vorangegangenen Brief vorschlug. Da zur <link ref="messkatalog" subref="messkatalog-ostern1782" linktext="false">Frühjahrsmesse 1782</link> bereits eine Übersetzung in Leipzig erschien (vgl. <wwwlink address="https://gdz.sub.uni-goettingen.de/de/id/PPN82220794X?tify=%7B%22pages%22%3A%5B26%2C27%5D%2C%22view%22%3A%22info%22%7D">Messkatalog, S.&#x202F;276</wwwlink>), zerschlug sich das Projekt.
+</marginal>
+
+<marginal letter="670" page="440" line="3" sort="1">
+<bzg>wie mit Hume</bzg> mit Hamanns <link ref="hamann" subref="hamann-dialogues" linktext="false">Hume-Übersetzung</link> von 1781
+</marginal>
+
+<marginal letter="670" page="440" line="3" sort="2">
+<bzg>Schlötzer&#x202F;…&#x202F;herausgegeben</bzg> <link ref="schlozer" subref="schlozer-pocken" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="440" line="8">
+<bzg>Hänschen</bzg> <link ref="hamann-jm" linktext="true" />, vgl. <intlink letter="666" page="428" line="1" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="440" line="9">
+<bzg>Monachom</bzg> von Krasicki, Monachomachia, oder der Krieg der Mönche?!?
+</marginal>
+
+<marginal letter="670" page="440" line="10">
+<bzg>Choczim. Woyna</bzg> <link ref="krasicki" subref="krasicki-woyna" linktext="true" />
 </marginal>
 
    

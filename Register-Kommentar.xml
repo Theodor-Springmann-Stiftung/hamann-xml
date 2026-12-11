@@ -5182,6 +5182,18 @@ vermutl. zus. mit <link ref="auvigny" linktext="true" />, <titel>Anecdotes galan
 </subsection>
 </kommentar>
 
+<kommentar id="dimsdale" type="neuzeit">
+<lemma>Thomas Dimsdale</lemma>
+<eintrag>1712–1800. Englischer Arzt, Pionier der Pockenvariolation, bereiste 1768 und 1781 Russland, um die Zarenfamilie zu impfen; siehe <wwwlink address="https://d-nb.info/gnd/117641650">GND</wwwlink>.
+</eintrag>
+<subsection id="dimsdale-inoculation" type="neuzeit">
+<lemma>Dimsdale, <titel>Tracts on inoculation</titel></lemma>
+<eintrag><titel>Tracts, on inoculation, Written and published at St. Petersburg in the year 1768, By Command of her Imperial Majesty, the Empress of all the Russias: With additional observations on epidemic small-pox, on the Nature of that Disease, and on the different Success of the various Modes of Inoculation.</titel> Digitalisat: <wwwlink address="https://archive.org/details/b33286966">Internet Archive</wwwlink>.<line type="break" />
+Übersetzung: <titel>Des Barons Thomas Dimsdale Schriften über die Einpfropfung der Blattern</titel> (Leipzig: Fritsch 1782, erschienen zur <wwwlink address="https://gdz.sub.uni-goettingen.de/de/id/PPN82220794X?tify=%7B%22pages%22%3A%5B26%2C27%5D%2C%22view%22%3A%22info%22%7D">Ostermesse 1782, vgl. Messkatalog, S.&#x202F;276</wwwlink>).
+</eintrag>
+</subsection>
+</kommentar>
+
 <kommentar id="diogenes" type="neuzeit">
 <lemma>Diogenes Laertius</lemma>
 <eintrag>3. Jh.</eintrag>
@@ -19888,6 +19900,11 @@ Zum berühmten Bibliothekskatalog Salthenius’: <titel>XXII. Daniel Salthenius<
 <kommentar id="schlozer" type="neuzeit">
 <lemma>August Ludwig Schlözer</lemma>
 <eintrag>1735–1809. Historiker und Staatsrechtler, 1761–1770 in Russland u.a. als Adjunkt der Petersburger Akademie der Wissenschaften, ab 1770 Professor in Göttingen und als aufklärerischer Publizist aktiv; siehe <wwwlink address="https://www.deutsche-biographie.de/gnd118608339.html#ndbcontent">Fleischer, Dirk: Schlözer, August Ludwig von, in: <titel>NDB</titel>&#x202F;23 (2007), S.&#x202F;98f.</wwwlink></eintrag>
+<subsection id="schlozer-pocken" type="neuzeit" sort="5">
+<lemma>Schlözer, <titel>Von der Unschädlichkeit der Pocken in Russland</titel></lemma>
+<eintrag>
+<titel>Von der Unschädlichkeit der Pocken in Rußland und von Rußlands Bevölkerung überhaupt</titel> (Göttingen, Gotha: Dieterich 1768). Digitalisat: <wwwlink address="https://doi.org/10.3931/e-rara-34542">ZB Zürich: NO 910</wwwlink>.</eintrag>
+</subsection>
 <subsection id="schlozer-nordischegeschichte" type="neuzeit" sort="10">
 <lemma>Schlözer, <titel>Allgemeine Nordische Geschichte</titel></lemma>
 <eintrag>
