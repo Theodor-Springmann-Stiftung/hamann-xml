@@ -5246,6 +5246,12 @@ Dt. Übers. zitiert nach: Otto Apel und Hans Günter Zekl (Übers.), <titel>Lebe
 </eintrag>
 </kommentar>
 
+<kommentar id="dippel" type="neuzeit">
+<lemma>Johann Konrad Dippel</lemma>
+<eintrag>1673–1734. Theologe, Arzt und Alchemist, unter den Pseudonyma Christianus Demokritus und Ernst Christian Kleinmann pietistischer Schriftsteller, siehe <wwwlink address="https://www.deutsche-biographie.de/gnd118679767.html#ndbcontent">Schmidt, Martin: Dippel, Johann Conrad, in: <titel>NDB</titel>&#x202F;3 (1957), S.&#x202F;737f.</wwwlink>
+</eintrag>
+</kommentar>
+
 <kommentar id="dissertation-extraordinaire" type="neuzeit">
 <lemma>Dissertation sur la question extraordinaire</lemma>
 <eintrag>Dissertation sur la question extraordinaire proposée par l’académie royale des sciences et belles-lettres, qui a partagé le prix adiugé le 1. Juin MDCCLXXX (Berlin: Decker 1780). – Die Publikation enthält zwei Beantwortungen, eine negative von <wwwlink address="https://www.deutsche-biographie.de/pnd118508121.html#ndbcontent">Rudolf Zacharias Becker</wwwlink> und eine positive von <wwwlink address="https://www.deutsche-biographie.de/sfz8061.html">Frédéric de Castillon</wwwlink>. – Digitalisat: <wwwlink address="http://digital.slub-dresden.de/id322848024">SLUB Dresden: Encycl.104</wwwlink>, <wwwlink address="https://books.google.de/books?id=knN45iX61pQC">Google Books</wwwlink>.
@@ -5523,7 +5529,7 @@ Axel Schönberger (Übers.), <titel>Die Ars minor des Aelius Donatus: lateinisch
 <subsection id="dupuy-templiers" type="neuzeit" sort="10">
 <lemma>Dupuy, <titel>Histoire de l’ordre militaire des Templiers</titel></lemma>
 <eintrag>
-<titel>Histoire de l’ordre militaire des Templiers, ou chevaliers du Temple de Jérusalem, depuis son Etablissement jusqu’à sa Décadence &#x26; sa suppression. Par Pierre Du-Puy. Nouvelle édition</titel> (Brüssel: Foppens 1751). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10362134-5">BSB München: 4 Herald. 37</wwwlink>.</eintrag>
+<titel>Histoire de l’ordre militaire des Templiers, ou chevaliers du Temple de Jérusalem, depuis son Etablissement jusqu’à sa Décadence &#x26; sa suppression. Par Pierre Du-Puy. Nouvelle édition</titel> (Brüssel: Foppens 1751). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10362134-5">BSB München: 4 Herald. 37</wwwlink>. – Für die 1780er ist die Ausgabe Brüssel 1751 maßgeblich, etwa <link ref="nicolai" linktext="false">Nicolai</link> benutzte sie; <link ref="herder" linktext="false">Herder</link> benutzte jedoch die Ausgabe <wwwlink address="https://www.digitale-sammlungen.de/view/bsb10455611?page=40%2C41">Brüssel 1713</wwwlink>; die editio princeps des Dupuy ist <wwwlink address="https://data.onb.ac.at/rep/107F3F90">Paris 1754</wwwlink>, es gab außerdem Neuausgaben Paris 1685 und 1700.</eintrag>
 </subsection>
 <subsection id="dupuy-sophocle" type="neuzeit" sort="20">
 <lemma>Dupuy, <titel>Tragédies de Sophocle</titel></lemma>
@@ -13117,6 +13123,11 @@ L
 </subsection>
 </kommentar>
 
+<kommentar id="laud-w" type="neuzeit">
+<lemma>William Laud</lemma>
+<eintrag>1573–1645. Erzbischof von Canterbury und Berater Charles I.; 1645 hingerichtet; siehe <wwwlink address="https://d-nb.info/gnd/118570099">GND</wwwlink>.</eintrag>
+</kommentar>
+
 <kommentar id="laubmeyer-jc" type="neuzeit">
 <lemma>Johann Christian Laubmeyer</lemma>
 <eintrag>1718–1765. Professor der Medizin und Chemie, Inhaber der Altstädtischen Apotheke.</eintrag>
@@ -14445,6 +14456,10 @@ WA 30, 2, S.&#x202F;632–646.
 
 M
 
+<kommentar id="makarios" type="neuzeit">
+<lemma>Makarios der Ägypter</lemma>
+<eintrag>Um 300 bis um 390 n.&#x202F;Chr. Einsiedler in Ägypten, dem später die <titel>Homiliae spirituales</titel> zugeschrieben wurden, eine Sammlung von christlichen Lehrreden, die noch für den Pietismus wichtig war, vgl. etwa die Ausgabe <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10628209-1">Leipzig 1714</wwwlink>.</eintrag>
+</kommentar>
 
 <kommentar id="machiavelli" type="neuzeit">
 <lemma>Niccolo Machiavelli</lemma>
@@ -15258,7 +15273,7 @@ Gest. um 180 n.&#x202F;Chr. Bischof von Sardes bei Smyrna und frühchristlicher 
 <subsection id="menasse-vindiciae" type="neuzeit" sort="10">
 <lemma>Menasse, <titel>Vindiciae Judaeorum</titel></lemma>
 <eintrag>
-<titel>Vindiciae Judaeorum, or a letter in answer to certain questions propounded by a nobel and learned gentleman, touching the reproaches cast on the nation of the jevvs; wherein all objections are candidly, and yet fully cleared</titel> (s.l. 1656). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11009470-4">BSB München: Jud. 183 s</wwwlink>. 1782 auf Veranlassung <link ref="mendelssohn" subref="mendelssohn-rettung" linktext="false">Mendelssohns</link> von <link ref="herz" linktext="true" />. übersetzt.
+<titel>Vindiciae Judaeorum, or a letter in answer to certain questions propounded by a nobel and learned gentleman, touching the reproaches cast on the nation of the jevvs; wherein all objections are candidly, and yet fully cleared</titel> (s.l. 1656). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11009470-4">BSB München: Jud. 183 s</wwwlink>. 1782 auf Veranlassung <link ref="mendelssohn" subref="mendelssohn-rettung" linktext="false">Mendelssohns</link> von <link ref="herz" linktext="true" /> übersetzt.
 </eintrag>
 </subsection>
 </eintrag>

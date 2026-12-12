@@ -102205,7 +102205,7 @@ Brief Nr. 670
 </marginal>
 
 <marginal letter="670" page="441" line="3">
-<bzg>Arndts Psalter</bzg> vmtl. <link ref="arndt" subref="arndt-psalter" linktext="true" />
+<bzg>Arndts Psalter</bzg> vmtl. <link ref="arndt-j" subref="arndt-psalter" linktext="true" />
 </marginal>
 
 <marginal letter="670" page="441" line="4" sort="1">
@@ -102222,6 +102222,66 @@ Brief Nr. 670
 
 <marginal letter="670" page="441" line="7">
 <bzg>Jarchi Comm.</bzg> <link ref="raschi" linktext="true" />, Kommentar zum Pentateuch; Ausgabe nicht ermittelt
+</marginal>
+
+<marginal letter="670" page="441" line="8">
+<bzg>Petersen Psalter</bzg> von <link ref="petersen-jw" linktext="true" />, entweder seine Übersetzung <wwwlink address="https://purl.uni-rostock.de/rosdok/ppn867073195"><titel>Stimmen aus Zion […]</titel> (1721)</wwwlink> oder die Exegese <wwwlink address=""><titel>Die Psalmen Davids […]</titel> (Frankfurt, Leipzig 1719)</wwwlink>
+</marginal>
+
+<marginal letter="670" page="441" line="9">
+<bzg>apostol. Gesch</bzg> von <link ref="petersen-jw" linktext="true" />, Werk nicht ermittelt
+</marginal>
+
+<marginal letter="670" page="441" line="10">
+<bzg>Swedenborg</bzg> von <link ref="swedenborg" linktext="true" />, Werk nicht ermittelt
+</marginal>
+
+<marginal letter="670" page="441" line="11">
+<bzg>Lavden et Manasse</bzg> vmtl. <link ref="laud-w" linktext="true" /> und <link ref="menasse" linktext="true" />, die wohl zusammengebundenen Schriften nicht ermittelt
+</marginal>
+
+<marginal letter="670" page="441" line="12">
+<bzg>Brenii Commentarius</bzg> ein unbekannter Apokalypsekommentar und eine Schrift von <link ref="dippel" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="441" line="15">
+<bzg>Flud in Ezech.</bzg> Liste komplettieren?!?
+</marginal>
+
+<marginal letter="670" page="442" line="10">
+<bzg>Macarius NB</bzg> <link ref="makarios" linktext="true" />, etwa die Ausgabe <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10628209-1">Leipzig 1714</wwwlink>
+</marginal>
+
+<marginal letter="670" page="442" line="21">
+<bzg>Macarium u Dippel</bzg> die Bücher von <link ref="makarios" linktext="true" /> und <link ref="dippel" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="443" line="18" sort="1">
+<bzg>meinen Aufsätzen</bzg> <link ref="hamann" subref="hamann-humeessay" linktext="false">Hamann, <titel>Epistolische Nachlese eines Metakritikers</titel></link>, vgl. <intlink letter="665" page="426" line="4" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="443" line="18" sort="2">
+<bzg>Prolegomena</bzg> <link ref="kant" subref="kant-prolegomena" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="443" line="19">
+<bzg>Nicolai’s Tempelherren</bzg> <link ref="nicolai" subref="nicolai-tempelherrenorden" linktext="true" />, 2.&#x202F;Aufl.
+</marginal>
+
+<marginal letter="670" page="443" line="20">
+<bzg>alte Ausgabe des de Puy</bzg> <link ref="dupuy" subref="dupuy-templiers" linktext="true" />; Hamann versucht wohl, die strittige Stelle um mahommerie/malhommerie in alten Ausgaben zu verifizieren, vgl. <intlink letter="668" page="437" line="20" linktext="true" />. Neben der Ausgabe Brüssel 1751, die für die 1780er maßgeblich ist und die auch <link ref="nicolai" linktext="false">Nicolai</link> benutzte, gibt es die <wwwlink address="https://www.digitale-sammlungen.de/view/bsb10455611?page=40%2C41">Ausgabe Brüssel 1713</wwwlink>, die <link ref="herder" linktext="false">Herder</link> benutzte. Die editio princeps des Dupuy ist <wwwlink address="https://data.onb.ac.at/rep/107F3F90">Paris 1754</wwwlink>, es gab außerdem Neuausgaben Paris 1685 und 1700.
+</marginal>
+
+<marginal letter="670" page="443" line="22" sort="1">
+<bzg>Niceron</bzg> ?!?
+</marginal>
+
+<marginal letter="670" page="443" line="22" sort="2">
+<bzg>Bates vitae</bzg> 
+</marginal>
+
+<marginal letter="670" page="443" line="23">
+<bzg>Herausgeber</bzg> Mglw. Jean Godefroy oder sein Sohn; ist aber ziemlich unklar und umstritten?!?
 </marginal>
 
    
