@@ -750,6 +750,18 @@ In der <titel>Opera</titel>-Ausgabe von 1590 (s.o.) Bd.&#x202F;2, S.&#x202F;177�
 <titel>Rußisch-Kaiserliche Ordnung der Handels-Schiffahrt auf Flüßen Seen und Meeren. Erster Theil. Auf Allerhöchsten Befehl aus dem rußischen übersezt von C. G. Arndt</titel> (St. Petersburg: Weitbrecht, Schnoor 1781). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10227488-9">BSB München: 4 Merc. 72</wwwlink>.
 </eintrag>
 </subsection>
+<subsection id="arndt-polizey" type="neuzeit" sort="50">
+<lemma>Arndt, <titel>Rußisch-Kaiserliche Polizeyordnung</titel></lemma>
+<eintrag>
+<titel>Rußisch-Kaiserliche Polizeyordnung. Erster Theil. Auf Allerhöchsten Befehl aus dem rußischen übersetzt von C. G. Arndt</titel> (St. Petersburg: Schnoor 1782). Digitalisat: <wwwlink address="https://resolver.sub.uni-goettingen.de/purl?PPN670616788">SUB Göttingen: 8 J STAT XVI, 5260</wwwlink>.
+</eintrag>
+</subsection>
+<subsection id="arndt-magazine" type="neuzeit" sort="60">
+<lemma>Arndt, <titel>Anordnung wegen der Stadt-Magazine</titel></lemma>
+<eintrag>
+<titel>Anordnung wegen der Stadt-Magazine für Hanf, Flachs, Tobak, Oehl, Talch, und andere Waaren in der Haupt- Gouvernements- und See-Stadt St. Petersburg. Auf Allerhöchsten Befehl aus dem rußischen übersetzt von C. G. Arndt</titel> (St. Petersburg: Weitbrecht, Schnoor 1782). Digitalisat: <wwwlink address="https://resolver.sub.uni-goettingen.de/purl?PPN664011411">SUB Göttingen: 4 H RUSS 430/95</wwwlink>.
+</eintrag>
+</subsection>
 </kommentar>
 
 <kommentar id="arndt-j" type="neuzeit">
@@ -1226,6 +1238,17 @@ Dt. Übers. zitiert nach: E. und L.L. Schücking und J. Klein (Übers.), <titel>
 <lemma>George Bassa</lemma>
 <eintrag>Hamanns Freund „Bassa“ seit der Zeit als Hofmeister bei <link ref="witten-a" linktext="true" />; als Kaufmann in Riga und <wwwlink address="https://www.geonames.org/459279">Mitau</wwwlink> tätig. In den <link ref="hamann" subref="gedanken-lebenslauf" linktext="false"><titel>Gedanken über meinen Lebenslauf</titel></link> mehrmals thematisiert (LS S.&#x202F;327, 331, 433). Hamann versuchte ihm die Übersetzung und Verbreitung einer Schrift zu organisieren, mithilfe derer der Freund Auskunft über seine ihm unbekannte Herkunft zu erlangen hoffte. Der Spitzname ist abgeleitet von der Bez. für einen türkischen Provinz-Statthalter (wie „Pascha“).
 </eintrag>
+</kommentar>
+
+<kommentar id="bates-w" type="neuzeit">
+<lemma>William Bates</lemma>
+<eintrag>1625–1699. Presbyterianischer Prediger und Gelehrter, siehe <wwwlink address="https://d-nb.info/gnd/138701040">GND</wwwlink>.
+</eintrag>
+<subsection id="bates-vitae" type="neuzeit">
+<lemma>Bates, <titel>Vitae selectorum aliquot virorum</titel></lemma>
+<eintrag><titel>Vitae selectorum aliquot virorum Qui Doctrina, Dignitate, aut Pietate inclaruere</titel> (London 1681). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10050386-3">BSB München: 4 Biogr.c. 16 m</wwwlink>.
+</eintrag>
+</subsection>
 </kommentar>
 
 <kommentar id="batteux" type="neuzeit">
@@ -16752,7 +16775,7 @@ N
 
 <kommentar id="niceron" type="neuzeit">
 <lemma>Jean-Pierre Nicéron</lemma>
-<eintrag>1685–1738. Barnabitenpater in Paris. <titel>Biographie universelle, ancienne et moderne</titel> (Bd.&#x202F;31, 1822), S.&#x202F;217f.</eintrag>
+<eintrag>1685–1738. Barnabitenpater in Paris, Compilator; siehe <titel>Biographie universelle, ancienne et moderne</titel> (Bd.&#x202F;31, 1822), S.&#x202F;217f.</eintrag>
 <subsection id="niceron-memoires" type="neuzeit">
 <lemma>Nicéron, <titel>l’Histoire des hommes illustres</titel></lemma>
 <eintrag>

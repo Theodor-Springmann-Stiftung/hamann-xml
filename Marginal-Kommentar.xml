@@ -101176,7 +101176,7 @@ Brief Nr. 666
 </marginal>
 
 <marginal letter="666" page="428" line="5">
-<bzg>ursprüngl. Geister</bzg> <link ref="obereit" subref="obereit-tiefdenker" linktext="true" />
+<bzg>ursprüngl. Geister</bzg> <link ref="obereit" subref="obereit-tiefdenker" linktext="true" />, vgl. <intlink letter="670" page="444" line="34" linktext="true" />
 </marginal>
 
 <marginal letter="666" page="428" line="7" sort="1">
@@ -102273,15 +102273,95 @@ Brief Nr. 670
 </marginal>
 
 <marginal letter="670" page="443" line="22" sort="1">
-<bzg>Niceron</bzg> ?!?
+<bzg>Niceron</bzg> <link ref="niceron" subref="niceron-memoires" linktext="true" />; <link ref="dupuy" linktext="true" /> wird sonderbarerweise nirgends behandelt, vgl. das Gesamtregister in <wwwlink address="https://www.digitale-sammlungen.de/view/bsb10601730?page=16%2C17">Bd.&#x202F;43</wwwlink>
 </marginal>
 
 <marginal letter="670" page="443" line="22" sort="2">
-<bzg>Bates vitae</bzg> 
+<bzg>Bates vitae</bzg> <link ref="bates-w" subref="bates-vitae" linktext="true" />
 </marginal>
 
 <marginal letter="670" page="443" line="23">
-<bzg>Herausgeber</bzg> Mglw. Jean Godefroy oder sein Sohn; ist aber ziemlich unklar und umstritten?!?
+<bzg>Herausgeber</bzg> Für die Dupuy-Neuausgaben von 1713 und 1751 waren wohl Mitglieder der Gelehrtenfamilie Godefroy verantwortlich; wer genau, ist nicht bekannt und geht aus den Vorworten nicht hervor.
+</marginal>
+
+<marginal letter="670" page="443" line="26" sort="1">
+<bzg>Er</bzg> <link ref="hamann-jm" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="443" line="26" sort="2">
+<bzg>Hill</bzg> <link ref="hill" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="443" line="26">
+<bzg>Fratres Poloni</bzg> <link ref="bibliotheca-fratrum-polonorum" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="444" line="20">
+<bzg>Hartung</bzg> <link ref="hartung-gl" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="444" line="22">
+<bzg>N. P. Journal</bzg> <link ref="arndt-cg" subref="arndt-neues-petersburgjournal" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="444" line="23">
+<bzg>a. C.</bzg> nicht ermittelt
+</marginal>
+
+<marginal letter="670" page="444" line="24">
+<bzg>SchiffartsOrdnung</bzg> <link ref="arndt-cg" subref="arndt-seerecht" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="444" line="25" sort="1">
+<bzg>Policey –</bzg> <link ref="arndt-cg" subref="arndt-polizey" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="444" line="25" sort="2">
+<bzg>MagazinOrdnung</bzg> <link ref="arndt-cg" subref="arndt-magazine" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="444" line="26">
+<bzg>2 Def.</bzg> nicht ermittelt
+</marginal>
+
+<marginal letter="670" page="444" line="30">
+<bzg>Dengelschen Laden</bzg> die <link ref="dengel-cg" linktext="false">Wagner- und Dengelsche</link> Buchhandlung
+</marginal>
+
+<marginal letter="670" page="444" line="34">
+<bzg>ursprüngl&#x202F;Zusammenhang</bzg> <link ref="obereit" subref="obereit-tiefdenker" linktext="true" />, vgl. <intlink letter="666" page="428" line="5" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="445" line="1">
+<bzg>Samml. meiner Maculaturen</bzg> <intlink letter="668" page="437" line="7" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="446" line="3" sort="1">
+<bzg>Hänschen</bzg> <link ref="hamann-jm" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="446" line="3" sort="2">
+<bzg>Mutter</bzg> <link ref="schumacher-ar" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="446" line="4">
+<bzg>Dimsdalschen Uebersetzung</bzg> <link ref="dimsdale" subref="dimsdale-inoculation" linktext="true" />, vgl. <intlink letter="670" page="440" line="1" linktext="false">s.o.</intlink>
+</marginal>
+
+<marginal letter="670" page="446" line="5" sort="1">
+<bzg>Voyen</bzg> <intlink letter="670" page="440" line="11" linktext="false">s.o.</intlink>
+</marginal>
+
+<marginal letter="670" page="446" line="5" sort="2">
+<bzg>Einl.</bzg> nicht ermittelt
+</marginal>
+
+<marginal letter="670" page="446" line="6">
+<bzg>HE Friedl.</bzg> <link ref="friedlaender-w" linktext="true" />
+</marginal>
+
+<marginal letter="670" page="446" line="9">
+<bzg>beantw d 9 –</bzg> 20. November 1782 (greg.)
 </marginal>
 
    
