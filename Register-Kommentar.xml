@@ -485,7 +485,7 @@ Bd. 1 (London 1755): <titel>Memoirs: containing the lives of several ladies of G
 
 <kommentar id="anchersen-jp" type="neuzeit">
 <lemma>Johannes Peder Anchersen</lemma>
-<eintrag>1700–1765. Dän. klassischer Philologe und Althistoriker, auch Justizrat.</eintrag>
+<eintrag>1700–1765. Dänischer klassischer Philologe und Althistoriker, auch Justizrat.</eintrag>
 <subsection id="anchersen-horaz" type="neuzeit">
 <lemma>Anchersen, <titel>Horatii Carmina sæcularia</titel></lemma>
 <eintrag><titel>Horatii Carmina sæcularia ad laudem Phoebi &amp; Dianæ dicta, ex antiquissima recensione Sidonii nunc primum edita, argumentis &amp; nova paraphrasi collustrata, Autore Joanne Petro Anchersen</titel> (13 Bde., Kopenhagen 1749–1760).
@@ -752,6 +752,17 @@ In der <titel>Opera</titel>-Ausgabe von 1590 (s.o.) Bd.&#x202F;2, S.&#x202F;177�
 </subsection>
 </kommentar>
 
+<kommentar id="arndt-j" type="neuzeit">
+<lemma>Johann Arndt</lemma>
+<eintrag>1555–1621. Nachreformatorischer Theologe Generalsuperintendent in Celle, siehe <wwwlink address="https://d-nb.info/gnd/118504134">GND</wwwlink>.</eintrag>
+<subsection id="arndt-psalter" type="neuzeit" sort="10">
+<lemma>Arndt, <titel>Wohlklingender Psalter Davids</titel></lemma>
+<eintrag>
+<titel>Herrn Johann Arndts Wohlklingender Psalter Davids Oder: Trostreiche Predigten und Betrachtungen […]</titel> (2 Bde., Hof 1739–1740). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10363421-4">BSB München: 4 Hom. 126</wwwlink>.
+</eintrag>
+</subsection>
+</kommentar>
+
 <kommentar id="arnoldi" type="neuzeit">
 <lemma>Albert Jakob Arnoldi</lemma>
 <eintrag>1750–1835. Orientalist und 1778 Professor der Philologia sacra und Kirchengeschichte in Hanau, siehe <wwwlink address="https://www.deutsche-biographie.de/pnd116352043.html#adbcontent">Henke, Ernst, Arnoldi, Albert Jakob, in: <titel>ADB</titel>&#x202F;1 (1875), S.&#x202F;589</wwwlink>.</eintrag>
@@ -789,7 +800,7 @@ In der <titel>Opera</titel>-Ausgabe von 1590 (s.o.) Bd.&#x202F;2, S.&#x202F;177�
 <titel>Mémoires du Chevalier d’Arvieux, contenant ses Voyages à Constantinople, dans l’Asie, la Syrie, la Palestine, l’Egypte, la Barbarie, la description de ces Païs, les Religions, les murs, les Coûtumes, le Négoce de ces Peuples, leurs Gouvernemens, l’Histoire naturelle et les événemens les plus considerables, recüeillis de ses Memoires origineaux, et mis en ordre avec des réfléxions par le Jean-Baptiste Labat</titel> (Paris 1735). Digitalisat, Bd.&#x202F;1: <wwwlink address="http://nbn-resolving.de/urn:nbn:de:bsz:180-digad-4803">UB Mannheim: Sch 054/095-1</wwwlink>.
 <line type="break" />
 Übers.: <titel>Des Herrn von Arvieux hinterlassene merkwürdige Nachrichten, worinnen er sowol seine Reise nach Constantinopel, in Asien, Syrien, dem gelobten Lande, Egypten, und der Barbarei, als auch die Beschaffenheit dieser Länder, die Religion, Sitten, Gebräuche, und Handlung dieser Völker, nebst der Regierungsart, der natürlichen Historie, und den besondern in diesen Gegenden vorgefallenen Begebenheiten, genau und richtig beschreibet, im Franz, hg. von Labat und iezt ins Dt. übers.</titel> (6 Bde., Kopenhagen, Leipzig 1753–56). Digitalisat, Bd.&#x202F;1: <wwwlink address="http://nbn-resolving.de/urn:nbn:de:bsz:16-diglit-54366">UB Heidelberg: A 3548 RES</wwwlink>.</eintrag>
-</subsection>r
+</subsection>
 </kommentar>
 
 <kommentar id="askew" type="neuzeit">
@@ -819,6 +830,17 @@ Vll. <titel>Fabvlae aesopicae graecae qvae Maximo Planudi tribvvntvr. Ad vetervm
 <kommentar id="aspasia" type="neuzeit">
 <lemma>Aspasia von Milet</lemma>
 <eintrag>Lehrerin des <link ref="sokrates" linktext="true" /> in der Rhetorik (<link ref="platon" subref="plat-menex" linktext="true" />, 235e); Gastgeberin eines philosophischen Salons und Frau (bzw. Hetäre) von Perikles.</eintrag>
+</kommentar>
+
+<kommentar id="astruc" type="neuzeit">
+<lemma>Jean Astruc</lemma>
+<eintrag>1684–1766. Französischer Arzt, Naturforscher und Religionswissenschaftler, siehe <wwwlink address="https://d-nb.info/gnd/116372354">GND</wwwlink>.</eintrag>
+<subsection id="astruc-conjectures" type="neuzeit">
+<lemma>Astruc, <titel>Conjectures sur les memoires originaux</titel></lemma>
+<eintrag>
+<titel>Conjectures sur les memoires originaux dont il paroit que Moyse s’est servi pour composer le livre de la Genese</titel> (Brüssel 1753). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10409815-5">BSB München: Exeg. 58 d</wwwlink>.
+</eintrag>
+</subsection>
 </kommentar>
 
 <kommentar id="athenagoras" type="neuzeit">
@@ -2724,6 +2746,12 @@ Hamanns Notiz dazu N&#xA0;V S.&#x202F;276/13: „Taseodrugiten, eine Art Montani
 <lemma>Johann Jakob Breitinger</lemma>
 <eintrag>1701–1776. Philologe und Ästhetiker. 1740 erschien, versehen mit einer Vorrede Bodmers, 1740 Breitingers <titel>Critische Dichtkunst,</titel> worin das alte Prinzip der Nachahmung der Natur hin zur freien Schöpferkraft der Phantasie überschritten wird. <wwwlink address="https://www.deutsche-biographie.de/pnd118514881.html#ndbcontent"> Ernst, Fritz: Breitinger, Johann Jakob, in: <titel>NDB</titel>&#x202F; 2 (1955), S.&#x202F;578.</wwwlink>.
 </eintrag>
+<subsection id="breitinger-septuaginta" type="neuzeit">
+<lemma>Breitinger, <titel>Septuaginta</titel></lemma>
+<eintrag>
+<titel>Vetus Testamentum ex versione Septuaginta interpretum</titel> (4 Bde., Zürich 1730–1732). Digitalisat: <wwwlink address="https://data.onb.ac.at/rep/1028037F">ÖNB Wien: 4.E.30.(Vol.1) ALT PRUNK</wwwlink>.
+</eintrag>
+</subsection>
 </kommentar>
 
 <kommentar id="breitinger-d" type="neuzeit">
@@ -4930,7 +4958,7 @@ Dangeuil verwandte sehr frei J. Tuckers <link ref="tucker" subref="tucker-essay"
 
 <kommentar id="dengel-jm" type="neuzeit">
 <lemma>Jeanne-Marie Dengel</lemma>
-<eintrag>Lebensdaten nicht ermittelt. Geb. Le Noble; Ehefrau von <link ref="dengel-cg" linktext="true" /> seit Oktober 1781; vgl. den <wwwlink address="https://de.wikipedia.org/wiki/Karl_Gustav_Dengel">Wikipedia-Eintrag</wwwlink> zu ihrem Sohn Karl Gustav.</eintrag>
+<eintrag>Lebensdaten nicht ermittelt. Geb. Le Noble; Ehefrau von <link ref="dengel-cg" linktext="true" /> seit 1781/82; vgl. den <wwwlink address="https://de.wikipedia.org/wiki/Karl_Gustav_Dengel">Wikipedia-Eintrag</wwwlink> zu ihrem Sohn Karl Gustav.</eintrag>
 </kommentar>
 
 <kommentar id="denham" type="neuzeit">
@@ -6753,7 +6781,7 @@ Wiss. Ausg.: Hans-Horst Henschen (Übers.), <titel>Bernard de Fontenelle: Toteng
 
 <kommentar id="friedrich-erdmann-anhalt-koethen" type="neuzeit">
 <lemma>Friedrich Erdmann von Anhalt-Köthen-Pleß</lemma>
-<eintrag>1731–1797.Fürst zu Anhalt-Köthen-Pleß.</eintrag>
+<eintrag>1731–1797. Fürst zu Anhalt-Köthen-Pleß.</eintrag>
 </kommentar>
 
 <kommentar id="friedrich-II" type="neuzeit">
@@ -12649,7 +12677,14 @@ fünfte Jahrhundert, aus gehörigen Gründen untersucht und bewiesen</titel> (3&
 <kommentar id="krasicki" type="neuzeit">
 <lemma>Ignacy Krasicki</lemma>
 <eintrag>1735–1801. Fürstbischof von Ermland, Primas von Polen und aufklärerischer, mit <link ref="friedrich-II" linktext="true" /> befreundeter Schriftsteller; siehe <wwwlink address="https://d-nb.info/gnd/119193310">GND</wwwlink>.</eintrag>
-<subsection id="krasicki-woyna" type="neuzeit" sort="10">
+<subsection id="krasicki-monachomachia" type="neuzeit" sort="10">
+<lemma>Krasicki, <titel>Monachomachia</titel></lemma>
+<eintrag>
+<titel>Monacho-machia czyli Woyna Mnichow</titel> (Warschau 1778). Digitalisat: <wwwlink address="https://polona.pl/preview/676746f0-18de-4f6e-9c56-430040746b44">Bibliotheka Jagiellońska</wwwlink>.<line type="break" />
+Übersetzung: <titel>Monachomachia, oder der Mönchen-Krieg, verfaßt von einem um die polnische Literatur sehr verdienten Bischofe. Aus dem Polnischen übersetzt von *** Herausgegeben vom Freyherrn von ***</titel> (Hamburg: Matthiessen 1782). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10036055-7">BSB München: P.o.rel. 2526</wwwlink>.
+</eintrag>
+</subsection>
+<subsection id="krasicki-woyna" type="neuzeit" sort="20">
 <lemma>Krasicki, <titel>Woyna chocimska</titel></lemma>
 <eintrag>
 <titel>Woyna chocimska</titel> (Warschau: Grölla 1780). Digitalisat: <wwwlink address="https://polona.pl/item-view/4bc31aaf-31bb-4c0a-9b4b-b057ff593df1/0/49d011d8-a5bf-44b9-8655-838a0f51bd5d">Biblioteka Narodowa</wwwlink>.
@@ -13020,6 +13055,23 @@ L
 <kommentar id="lange-sg" type="neuzeit">
 <lemma>Samuel Gotthold Lange</lemma>
 <eintrag>1711–1781. Deutscher Dichter.</eintrag>
+</kommentar>
+
+<kommentar id="lange-j" type="neuzeit">
+<lemma>Joachim Lange</lemma>
+<eintrag>1670–1744. Theologe in Halle, siehe <wwwlink address="https://d-nb.info/gnd/118569376">GND</wwwlink>.</eintrag> 
+<subsection id="lange-licht" type="neuzeit" sort="10">
+<lemma>Lange, <titel>Apostolisches Licht und Recht</titel></lemma>
+<eintrag>
+<titel>Apostolisches Licht und Recht</titel> (2 Bde., Halle 1729). Digitalisat: <wwwlink address="https://www.deutschestextarchiv.de/lange_licht01_1729">ULB Halle: AB 177016</wwwlink>.
+</eintrag>
+</subsection>
+<subsection id="lange-gloria" type="neuzeit" sort="20">
+<lemma>Lange, <titel>Gloria Christi et Christianismi</titel></lemma>
+<eintrag>
+<titel>Gloria Christi et Christianismi apocalyptico-prophetica nec non antisociana et antiiudaica</titel> (2 Bde., Halle 1740). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/details:bsb10325504">BSB München: 2 Dogm. 190 k</wwwlink>.
+</eintrag>
+</subsection>
 </kommentar>
 
 <kommentar id="langewitz" type="neuzeit">
@@ -14469,13 +14521,19 @@ Hamann arbeitete im Juli 1763 für einen Monat als Volontär in der Kantzlei des
 
 <kommentar id="maibom" type="neuzeit">
 <lemma>Marcus Maibom</lemma>
-<eintrag>1630–1710. Dän. Altphilologe und Musiktheoretiker.</eintrag>
+<eintrag>1630–1710. Dänischer Altphilologe und Musiktheoretiker.</eintrag>
 <subsection id="maibom-musicae" type="neuzeit">
 <lemma>Maibom, <titel>Antiquae Musicae Auctores</titel></lemma>
 <eintrag>
 <titel>Antiqvae Mvsicae Avctores Septem. Graece et Latine. Marcvs Meibomivs Restituit ac Notis explicavit</titel> (2 Bde., Amsterdam: Elzevir 1652) [<link ref="hamann" subref="hamann-biga" linktext="false">Biga</link>&#x202F;5/81: „Antiquae Musicae Autores gr. &#x26; lat. ex ed. Meibomii Vol. I. II. Amst. 652.“]. Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10216597-0">BSB München: 4 A.gr.c. 31-1/2</wwwlink>.
 </eintrag>
 </subsection>
+</kommentar>
+
+<kommentar id="maimonides" type="neuzeit">
+<lemma>Moses Maimonides</lemma>
+<eintrag>1138–1204. Bedeutender jüdischer Philosoph, Gelehrter und Arzt des Mittelalters, siehe <wwwlink address="http://d-nb.info/gnd/118576488">GND</wwwlink>.</eintrag>
+
 </kommentar>
 
 <kommentar id="mailly-l" type="neuzeit">
@@ -15191,6 +15249,12 @@ Gest. um 180 n.&#x202F;Chr. Bischof von Sardes bei Smyrna und frühchristlicher 
 <kommentar id="menasse" type="neuzeit">
 <lemma>Menasse ben Israel</lemma>
 <eintrag>1604–1657. Sephardischer Jude, Gelehrter und Verleger in Amsterdam; verhandelte in den 1650er Jahren mit Cromwell und dem englischen Parlament über die Rückkehr der Juden nach England (von wo sie seit 1290 vertrieben waren); siehe <wwwlink address="https://d-nb.info/gnd/118985140">GND</wwwlink>.
+<subsection id="menasse-conciliator" type="neuzeit" sort="5">
+<lemma>Menasse, <titel>Conciliator</titel></lemma>
+<eintrag>
+<titel>Conciliator, sive De convenientia locorum S. Scripturae, quae pugnare inter se videntur</titel> (Amsterdam 1633). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10354222-0">BSB München: 4 Exeg. 540</wwwlink>. 
+</eintrag>
+</subsection>
 <subsection id="menasse-vindiciae" type="neuzeit" sort="10">
 <lemma>Menasse, <titel>Vindiciae Judaeorum</titel></lemma>
 <eintrag>
@@ -15732,6 +15796,17 @@ Zweite Übers.: <titel>Das Verlohrne Paradies, aus dem Englischen Johann Miltons
 <subsection id="miller-siegwart" type="neuzeit">
 <lemma>Miller, <titel>Siegwart</titel></lemma>
 <eintrag><titel>Siegwart. Eine Klostergeschichte</titel> (2 Bde., Leipzig: Weygand 1776). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11278598-9">Stabi Augsburg: S 1088</wwwlink>.
+</eintrag>
+</subsection>
+</kommentar>
+
+<kommentar id="millius" type="neuzeit">
+<lemma>David Mill</lemma>
+<eintrag>1692–1756. Reformierter Theologe und Professor der orientalischen Sprachen in Utrecht, siehe <wwwlink address="https://d-nb.info/gnd/100213448">GND</wwwlink>.
+</eintrag>
+<subsection id="millius-septuaginta" type="neuzeit">
+<lemma>Mill, <titel>Septuaginta</titel></lemma>
+<eintrag><titel>Vetus testamentum ex versione Septuaginta Interpretum</titel> (Amsterdam 1725). Digitalisat: <wwwlink address="https://data.onb.ac.at/rep/1026F982">ÖNB Wien: 1.K.27.(Vol.1) ALT PRUNK</wwwlink>.
 </eintrag>
 </subsection>
 </kommentar>
@@ -17284,6 +17359,17 @@ Wiss. Ausg.: <titel>Pausanias: Reisen in Griechenland</titel>, auf Grund der kom
 </subsection>
 </kommentar>
 
+<kommentar id="pearson" type="neuzeit">
+<lemma>John Pearson</lemma>
+<eintrag>1613–1686. Englischer Theologe, siehe <wwwlink address="https://d-nb.info/gnd/121982157">GND</wwwlink>.</eintrag>
+<subsection id="pearson-critici" type="neuzeit" sort="10">
+<lemma>Pearson (Hg. u.a.), <titel>Critici sacri</titel></lemma>
+<eintrag>
+<titel>Critici sacri, sive doctissimorum virorum in SS. Biblia annotationes atque tractatus</titel> (9 Bde., London 1660). Digitalisat des Nachdrucks Frankfurt 1695–1701: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11398666-7">Stabi Bamberg</wwwlink>.
+</eintrag>
+</subsection>
+</kommentar>
+
 <kommentar id="peckock" type="neuzeit">
 <lemma>Philip Reinhold Peckock</lemma>
 <eintrag>Kontrolleur und Estimateur bei der <link ref="provinzial-akzise-und-zoll-direktion" linktext="true" />.</eintrag>
@@ -17417,6 +17503,16 @@ nicht ermittelt: <link ref="hamann" subref="hamann-biga" linktext="false">Biga</
 <kommentar id="petersen" type="neuzeit">
 <lemma>Johann Friedrich Petersen</lemma>
 <eintrag>Hofbuchhändler in <wwwlink address="https://www.geonames.org/459279">Mitau</wwwlink>.</eintrag>
+</kommentar>
+
+<kommentar id="petersen-jw" type="neuzeit">
+<lemma>Johann Wilhelm Petersen</lemma>
+<eintrag>1649–1727. Pietistischer Theologe, siehe <wwwlink address="https://d-nb.info/gnd/119129779">GND</wwwlink>.</eintrag>
+<subsection id="petersen-christoph" type="neuzeit" sort="10">
+<lemma>Petersen, <titel>Die Harmonie der Gesichter der Heiligen Offenbahrung</titel></lemma>
+<eintrag>
+<titel>Die Harmonie der Gesichter der Heiligen Offenbahrung</titel> (Frankfurt 1697). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11070205-5">SB Regensburg: 999/4Theol.syst.296</wwwlink>.</eintrag>
+</subsection>
 </kommentar>
 
 <kommentar id="peter-fw-hg" type="neuzeit">
@@ -18122,7 +18218,7 @@ In 3 Teilen wurde das Werk gedruckt, wobei nur die ersten beiden de Prades Disse
 Hamann begann in der Akzise- und Zolldirektion am 25. Mai 1767 auf Vermittlung von <link ref="kant" linktext="false">Kant</link> und <link ref="jacobi-jf" linktext="true" /> (vgl. <intlink letter="343" page="395" line="3" linktext="true" />). Er wurde in den zehn Jahren seines ‚Galeerendienstes‘ vor allem als Übersetzer ins Französische verwendet, zeitweilig auch als Sekretär (‚Secrétaire-Traducteur‘). Anfänglich verdiente er 16 Reichstaler im Monat, 1769 25 (<intlink letter="367" page="477" line="18" linktext="true" />), 1770 30 (<intlink letter="372" page="4" line="22" linktext="true" />), 1772 wurde sein Verdienst auf 25 reduziert (<intlink letter="378" page="18" line="2" linktext="true" />), vgl. auch das „Tableau de mes Finances“ in <link ref="hamann" subref="hamann-lettreperdue" linktext="false"><titel>Lettre perdues</titel></link>, N&#x202F;II,309.<line type="break" />
 Die Herabsetzung des Gehalts und eine allgemeinere Kritik Hamanns am französischen Finanzsystem <link ref="friedrich-II" linktext="false">Friedrichs II.</link> waren Anlass für einige Schriften der 1770er Jahre (vor allem die französischsprachigen). Zum französischen Finanzsystem vgl. <wwwlink address="https://books.google.de/books?id=ANuKDJxtQ-sC">Walter Schultze: Geschichte der preußischen Regieverwaltung von 1766–1786. In: Staats- und socialwissenschaftliche Forschungen, hg. von Gustav Schmoller. Bd. 7, Heft 3. Leipzig 1898.</wwwlink><line type="break" />
 Am 24. Januar 1777 wurde Hamann als Nachfolger von <link ref="blom-wy" linktext="true" /> zum Oberpackhof-Inspector am Licent ernannt (vgl. <intlink letter="480" page="291" line="5" linktext="true" />), auch dank der Vermittlung von <link ref="reichardt-jf" linktext="false">Reichardt</link> in Berlin. Sein Gehalt blieb das Gleiche wie zuvor (300 Reichstaler im Jahr), dazu kam aber freie Wohnung und Garten am Licent (am Holländer Baum) und etwa 100 Reichstaler jährlich an Voyen- bzw. Biergeldern (vgl. <intlink letter="484" page="303" line="11" linktext="true" />), deren späterer Wegfall ihm zusetzte. Außerdem wurde Hamann sein neuer Posten zunächst durch den Streit mit den <link ref="blom-w" linktext="false">Blomschen Erben</link> um den Garten der Dienstwohnung verleidet. Zu Hamanns finanzieller Situation in den späten 1770ern vgl. <intlink letter="545" page="53" line="3" linktext="true" /> und <intlink letter="574" page="148" line="29" linktext="true" />.<line type="break" />
-Im Herbst 1782 wurden preußischen Zöllnern die Voyen-Gelder gestrichen bzw. die entsprechenden Einnahmen mussten direkt der <link ref="general-akzise-und-zoll-direktion" linktext="false">Generaldirektion</link> zugeführt werden (1781 liefen die Einnahmen noch sehr gut, vgl. <intlink letter="622" page="306" line="13" linktext="true" />).
+Im Herbst 1782 wurden den preußischen Zöllnern die Voyengelder gestrichen bzw. die entsprechenden Einnahmen mussten direkt der <link ref="general-akzise-und-zoll-direktion" linktext="false">Generaldirektion</link> zugeführt werden, vgl. ausführlich dazu <intlink letter="670" page="440" line="11" linktext="true" />.
 </eintrag>
 </kommentar>
 
@@ -18459,6 +18555,11 @@ Von besonderer Bedeutung für Hamann ist Rappolts scherzhaftes Erbsengedicht „
 <kommentar id="rappolt-eh" type="neuzeit">
 <lemma>Eleonore Henriette Rappolt</lemma>
 <eintrag>Geb. Toussaint (1747–1820), seit 1767 Ehefrau von <link ref="rappolt-cs" linktext="true" />.</eintrag>
+</kommentar>
+
+<kommentar id="raschi" type="neuzeit">
+<lemma>Salomon ben Isaak, gen. Raschi bzw. Jarchi</lemma>
+<eintrag>Etwa 1040 bis 1105. Französischer Rabbiner und maßgeblicher Kommentator des Tanach und Talmud, siehe <wwwlink address="https://d-nb.info/gnd/118598325">GND</wwwlink>.</eintrag>
 </kommentar>
 
 <kommentar id="raspe" type="neuzeit">
