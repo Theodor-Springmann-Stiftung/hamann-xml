@@ -6188,7 +6188,7 @@ Initia doctrinae solidioris. Ed. VI. insigniter aucta. Cum fig. Lipsiae 1736. 17
 
 <kommentar id="euchel" type="neuzeit">
 <lemma>Isaac Abraham Euchel</lemma>
-<eintrag>1754–1804. Hauslehrer der Familie Meyer Friedlaender; Schüler <link ref="kant" linktext="false">Kants</link>, sollte auf dessen Vorschlag hin Dozent für Hebräisch werden; Übersetzer für Hebräisch und Jiddisch in Königsberg, begründete 1782 mit <link ref="friedlaender-d" linktext="true" /> die Gesellschaft zur Förderung der hebräischen Literaturfreunde und ihr Organ <titel>Ha-Meassef</titel> (Der Sammler); siehe <wwwlink address="https://d-nb.info/gnd/122891961">GND</wwwlink>.
+<eintrag>1754–1804. Hauslehrer der Familie <link ref="friedlaender-m" linktext="true" />; Schüler <link ref="kant" linktext="false">Kants</link>, sollte auf dessen Vorschlag hin Dozent für Hebräisch werden; Übersetzer für Hebräisch und Jiddisch in Königsberg, begründete 1782 mit <link ref="friedlaender-d" linktext="true" /> die Gesellschaft zur Förderung der hebräischen Literaturfreunde und ihr Organ <titel>Ha-Meassef</titel> (Der Sammler); siehe <wwwlink address="https://d-nb.info/gnd/122891961">GND</wwwlink>.
 </eintrag>
 </kommentar>
 
@@ -6533,7 +6533,7 @@ Jo. Alberti Fabricii SS. Theologiæ D. &amp; Prof. Publ. <titel>Bibliotheca grae
 
 <kommentar id="fircks-fe" type="neuzeit">
 <lemma>Friedrich Ewald von Fircks</lemma>
-<eintrag>1733–1802. Kurländischer Gutsbesitzer, u.a. der Schlösser Hasenpoth und Kalwen, außerdem Landrat des Kreises Pilten; vgl. die Widmung des bei <link ref="hinz" linktext="false">Hinz</link> erschienenen Bandes <wwwlink address="https://www.digitale-sammlungen.de/de/view/bsb10577006?page=3"><titel>Gedichte von einem pohlnischen Juden</titel></wwwlink> (Mitau, Leipzig 1772). Hinz war vmtl. 1780 Hofmeister bei einem seiner Söhne; Friedrich Ewald war wohl der Vetter von <link ref="fircks-cl" linktext="true" />.</eintrag>
+<eintrag>1733–1802. Kurländischer Gutsbesitzer, u.a. der Schlösser <wwwlink address="https://www.geonames.org/461602">Hasenpoth</wwwlink> und Kalwen, außerdem Landrat des Kreises Pilten; vgl. die Widmung des bei <link ref="hinz" linktext="false">Hinz</link> erschienenen Bandes <wwwlink address="https://www.digitale-sammlungen.de/de/view/bsb10577006?page=3"><titel>Gedichte von einem pohlnischen Juden</titel></wwwlink> (Mitau, Leipzig 1772). Hinz war vmtl. 1780 Hofmeister bei einem seiner Söhne; Friedrich Ewald war wohl der Vetter von <link ref="fircks-cl" linktext="true" />.</eintrag>
 </kommentar>
 
 <kommentar id="fischer-ad" type="neuzeit">
@@ -6559,6 +6559,15 @@ Jo. Alberti Fabricii SS. Theologiæ D. &amp; Prof. Publ. <titel>Bibliotheca grae
 <kommentar id="fischer-e" type="neuzeit">
 <lemma>Elisabeth Fischer</lemma>
 <eintrag>Heiratete 1780 <link ref="graun" linktext="true" />, Scheidung 1786. Tochter eines Kaufmanns, Nichte von <link ref="hartung-gl" linktext="true" />.</eintrag>
+</kommentar>
+
+<kommentar id="fischer-jb" type="neuzeit">
+<lemma>Jakob Benjamin Fischer</lemma>
+<eintrag>1731–1793. Apotheker und Schriftsteller in Riga, wirkte auch an <link ref="herder" linktext="false">Herders <titel>Volksliedern</titel></link> mit; siehe <wwwlink address="https://bbld.de/0000000087764732">BBLd</wwwlink>.</eintrag>
+<subsection id="fischer-gadebusch" type="neuzeit" sort="10">
+<lemma>Fischer, <titel>Beyträge und Berichtigungen</titel></lemma>
+<eintrag><titel>Beyträge und Berichtigungen zu Hrn. F. K. Gadebusch livländischer Bibliothek. Nebst andern kürzern Aufsätzen etc. Der nordischen Miscellaneen viertes Stück von August Wilhelm Hupel</titel> (Riga: Hartknoch 1782). Digitalisat: <wwwlink address="https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10732188-7">BSB München: H.lit.p. 130</wwwlink>.</eintrag>
+</subsection>
 </kommentar>
 
 <kommentar id="fischer-jf" type="neuzeit">
@@ -6816,6 +6825,11 @@ Wiss. Ausg.: Hans-Horst Henschen (Übers.), <titel>Bernard de Fontenelle: Toteng
 <kommentar id="friedlaender-d" type="neuzeit">
 <lemma>David Friedländer</lemma>
 <eintrag>1750–1834. Bruder von <link ref="friedlaender-w" linktext="true" />, ab 1771 als Seidenfabrikant in Berlin, Freund von <link ref="mendelssohn" linktext="true" /> und Schwiegersohn von <link ref="itzig-d" linktext="true" />.</eintrag>
+</kommentar>
+
+<kommentar id="friedlaender-m" type="neuzeit">
+<lemma>Meyer Friedländer</lemma>
+<eintrag>1745–1809. Bruder von <link ref="friedlaender-w" linktext="true" />.</eintrag>
 </kommentar>
 
 <kommentar id="friedlaender-s" type="neuzeit">
@@ -12981,7 +12995,7 @@ L
 
 <kommentar id="lachmann-j" type="neuzeit">
 <lemma>Joseph Lachmann</lemma>
-<eintrag>1756 bis nach 1815. Jüdischer Medizinstudent in Königsberg (immatrikuliert 1777, Dr. med. 1782), danach Arzt in Bauske, Hasenpoth und ab 1803 in St. Petersburg; veröffentlichte 1787 in Mitau die emanzipatorische Schrift <titel>Beantwortung der Bemerkungen über die Duldung der Juden in den Herzogtümern Kurland und Semgallen;</titel> siehe Hans-Jürgen Krüger: <titel>Die Judenschaft von Königsberg in Preußen 1700–1812</titel> (Marburg 1966), S.&#x202F;94.</eintrag>
+<eintrag>1756 bis nach 1815. Jüdischer Medizinstudent in Königsberg (immatrikuliert 1777, Dr. med. 1782), danach Arzt in Bauske, <wwwlink address="https://www.geonames.org/461602">Hasenpoth</wwwlink> und ab 1803 in St. Petersburg; veröffentlichte 1787 in Mitau die emanzipatorische Schrift <titel>Beantwortung der Bemerkungen über die Duldung der Juden in den Herzogtümern Kurland und Semgallen;</titel> siehe Hans-Jürgen Krüger: <titel>Die Judenschaft von Königsberg in Preußen 1700–1812</titel> (Marburg 1966), S.&#x202F;94.</eintrag>
 </kommentar>
 
 <kommentar id="lacombe" type="neuzeit">
@@ -17098,6 +17112,11 @@ O
 </subsection>
 </kommentar>
 
+<kommentar id="oettinger-m" type="neuzeit">
+<lemma>Moses Oettinger</lemma>
+<eintrag>Hauslehrer bei <link ref="friedlaender-w" linktext="true" />, siedelte 1782 nach <wwwlink address="https://www.geonames.org/461602">Hasenpoth</wwwlink> um.</eintrag>
+</kommentar>
+
 <kommentar id="ohlius" type="neuzeit">
 <lemma>Jacob Heinrich Ohlius</lemma>
 <eintrag>1715–1776. Professor der Rechte und Hofgerichtsrat in Königsberg, siehe <wwwlink address="https://www.deutsche-biographie.de/sfzo0818.html">Deutsche Biographie</wwwlink>.
@@ -20027,7 +20046,7 @@ Zum berühmten Bibliothekskatalog Salthenius’: <titel>XXII. Daniel Salthenius<
 <subsection id="schlegel-aufsaetze" type="neuzeit">
 <lemma>Schlegel (Hg.), <titel>Vermischte Aufsätze</titel></lemma>
 <eintrag>
-<titel>Vermischte Aufsätze und Urtheile über gelehrte Werke ans Licht gestellet von unterschiedenen Verfassern in und um Liefland</titel> (Riga: Hartknoch 1774–1780). – Digitalisat Bd. 1, St. 1 (1774): <wwwlink address="http://hdl.handle.net/10062/6008">UB Tartu</wwwlink>. – Bd. 1, St. 2 (1776): <wwwlink address="https://books.google.de/books?id=P8tbAAAAcAAJ">Google Books</wwwlink>. – Bd. 2, St. 1 (1780): <wwwlink address="http://hdl.handle.net/10062/6007">UB Tartu</wwwlink>.</eintrag>
+<titel>Vermischte Aufsätze und Urtheile über gelehrte Werke ans Licht gestellet von unterschiedenen Verfassern in und um Liefland</titel> (6 Stücke in 2 Bänden, Riga: Hartknoch 1774–1783). – Digitalisat Bd. 1, St. 1 (1774): <wwwlink address="http://hdl.handle.net/10062/6008">UB Tartu</wwwlink>. – Bd. 1, St. 2 (1776): <wwwlink address="https://books.google.de/books?id=P8tbAAAAcAAJ">Google Books</wwwlink>. – Bd. 2, St. 1 (1780): <wwwlink address="http://hdl.handle.net/10062/6007">UB Tartu</wwwlink>.</eintrag>
 </subsection>
 </kommentar>
 
