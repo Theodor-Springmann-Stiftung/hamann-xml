@@ -1472,7 +1472,11 @@ greg. 19.04.1753
 </marginal>
 
 <marginal letter="15" page="41" line="6">
-<intlink letter="10" page="27" line="11" linktext="true" />
+<bzg>Abt Bernis</bzg> <link ref="bernis" linktext="true" />, vgl. <intlink letter="10" page="27" line="11" linktext="true" />
+</marginal>
+
+<marginal letter="15" page="41" line="7">
+<bzg>Satire</bzg> <link ref="bernis" subref="bernis-lettre" linktext="true" />
 </marginal>
 
 <marginal letter="15" page="41" line="25">
@@ -28031,7 +28035,7 @@ Brief Nr. 242
 </marginal>
 
 <marginal letter="242" page="190" line="7">
-<bzg>Elbing</bzg> <wwwlink address="https://www.geonames.org/7532600">Elbing</wwwlink> in Königlich Preußen, 100&#x202F;km südwestlich von Königsberg; Kanter musste die Zensur für Hamanns <link ref="hamann" subref="hamann-hirten" linktext="false">Hirtenbriefe</link> dort einholen, weil sie ihm in Königsberg nicht gewährt wurde. <intlink letter="241" page="188" line="24" linktext="true" />
+<bzg>Elbing</bzg> <wwwlink address="https://www.geonames.org/7532600">Elbing</wwwlink> in Königlich Preußen, 100&#x202F;km südwestlich von Königsberg; Kanter musste die Zensur für Hamanns <link ref="hamann" subref="hamann-hirten" linktext="false"><titel>Hirtenbriefe</titel></link> dort einholen, weil sie ihm in Königsberg nicht gewährt wurde. <intlink letter="241" page="188" line="24" linktext="true" />
 </marginal>
 
 <marginal letter="242" page="190" line="14">
@@ -60824,10 +60828,10 @@ Zur Übersetzung der Schreiben vgl. <link ref="fin-l-1987" linktext="false">Fink
 <bzg>pierre à aiguiser le rasoir</bzg> nach der Tätigkeit von Hamanns Vater als Bader
 </marginal>
 
-<marginal letter="470" page="435" line="32">
+<marginal letter="470" page="435" line="32" sort="2">
 <bzg>Manceaux, Normands et Gascons</bzg> vmtl. eine Anspielung auf die französischstämmigen Mitglieder der <link ref="general-akzise-und-zoll-direktion" linktext="false">Generaladministration</link>
 </marginal>
-
+ 
 <marginal letter="470" page="436" line="2">
 <bzg>l’Art Royal</bzg> <link ref="koeppen" subref="koeppen-art-royal" linktext="true" />
 </marginal>
@@ -63003,7 +63007,7 @@ Brief Nr. 484
 </marginal>
 
 <marginal letter="484" page="300" line="24" >
-<bzg>zwo Hirtenbriefe</bzg> Hamanns Schreiben an die Generaladministration vom Spätsommer 1776, vgl. <intlink letter="470" page="435" line="2" linktext="true" />
+<bzg>zwo Hirtenbriefe</bzg> Hamanns <link ref="hamann" subref="hamann-generaladministration" linktext="false">Schreiben an die Generaladministration</link> vom Spätsommer 1776, vgl. <intlink letter="470" page="435" line="2" linktext="true" />. Die Bezeichnung „Hirtenbriefe“ ist eine Anspielung auf die finanzpolitische Satire <link ref="bernis" subref="bernis-lettre" linktext="false"><titel>Lettre pastorale à Madame la Marquise de Pompadour</titel></link>, vgl. <intlink letter="675" page="454" line="6" linktext="true" />.
 </marginal>
 
 <marginal letter="484" page="300" line="25" sort="1" >
@@ -77982,7 +77986,7 @@ Brief Nr. 574
 </marginal>
 
 <marginal letter="574" page="148" line="14">
-<bzg>langen Hirtenbrief</bzg> nicht überliefert
+<bzg>langen Hirtenbrief</bzg> Nicht überliefert; ‚Hirtenbrief‘ im traditionellen Sinne eines geistlichen Schreibens an hierarchisch unter einem stehende Personen, vgl. <wwwlink address="https://www.woerterbuchnetz.de/Adelung?lemid=H02696">Adelung, Bd.&#x202F;2, Sp.&#x202F;1212, s.v. Hirtenbrief</wwwlink>.
 </marginal>
 
 <marginal letter="574" page="148" line="16">
@@ -81776,7 +81780,7 @@ Brief Nr. 592
 </marginal>
 
 <marginal letter="592" page="192" line="24" sort="3">
-<bzg>Hirtenbrief</bzg> Vgl. <wwwlink address="https://www.woerterbuchnetz.de/Adelung?lemid=H02696">Adelung, Bd.&#x202F;2, Sp.&#x202F;1212, s.v. Hirtenbrief</wwwlink>: „im figürlichen Verstande, ein Kreis- oder Circular-Schreiben eines Bischofes, an die unter ihm stehenden Geistlichen, in Sachen die Seelsorge betreffend“; vgl. außerdem den Titel von <link ref="hamann" subref="hamann-hirten" linktext="true" />.
+<bzg>Hirtenbrief</bzg> Im Sinne eines Schreibens an hierarchisch unter einem stehende Personen (vgl. <wwwlink address="https://www.woerterbuchnetz.de/Adelung?lemid=H02696">Adelung, Bd.&#x202F;2, Sp.&#x202F;1212, s.v. Hirtenbrief</wwwlink>)
 </marginal>
 
 <marginal letter="592" page="192" line="24" sort="2">
@@ -87025,7 +87029,7 @@ Brief Nr. 612
 </marginal>
 
 <marginal letter="612" page="260" line="26">
-<bzg>Götzens Mäusim</bzg> nach dem Festungs-Gott in <link ref="at-dan" subref="at-dan11" linktext="false">Dan 11,38</link>
+<bzg>Götzens Mäusim</bzg> nach dem neu verehrten Festungs-Gott in <link ref="at-dan" subref="at-dan11" linktext="false">Dan 11,36–39</link>, nachdem der König den Göttern seiner Väter abtrünnigen wurde
 </marginal>
 
 <marginal letter="612" page="260" line="30">
@@ -102224,7 +102228,7 @@ Brief Nr. 670
 </marginal>
 
 <marginal letter="670" page="441" line="8">
-<bzg>Petersen Psalter</bzg> von <link ref="petersen-jw" linktext="true" />, entweder seine Übersetzung <wwwlink address="https://purl.uni-rostock.de/rosdok/ppn867073195"><titel>Stimmen aus Zion […]</titel> (1721)</wwwlink> oder die Exegese <wwwlink address=""><titel>Die Psalmen Davids […]</titel> (Frankfurt, Leipzig 1719)</wwwlink>
+<bzg>Petersen Psalter</bzg> von <link ref="petersen-jw" linktext="true" />, entweder seine Übersetzung <wwwlink address="https://purl.uni-rostock.de/rosdok/ppn867073195"><titel>Stimmen aus Zion […]</titel> (1721)</wwwlink> oder die Exegese <wwwlink address="https://books.google.de/books?id=MNswToZEmXQC"><titel>Die Psalmen Davids […]</titel> (Frankfurt, Leipzig 1719)</wwwlink>
 </marginal>
 
 <marginal letter="670" page="441" line="9">
@@ -102907,7 +102911,7 @@ Brief Nr. 675
 </marginal>
 
 <marginal letter="675" page="454" line="16">
-<bzg>Leute&#x202F;…&#x202F;voye</bzg> Die übrigen Königsberger Beamten der <link ref="provinzial-akzise-und-zoll-direktion" linktext="true" />, vgl. <intlink letter="672" page="448" line="12" linktext="true" />; die Supplik sollte von Korff wohl an <link ref="schulenburg" linktext="false">Schulenburg-Kehnert</link> (?!?) weitergeleitet werden, von dem sie auch eine (abschlägige) Antwort erhielten, vgl. <intlink letter="677" page="463" line="28" linktext="true" />. Elegie meint hier Trauerschrift (keine Gedicht).
+<bzg>Leute&#x202F;…&#x202F;voye</bzg> Die übrigen Königsberger Beamten der <link ref="provinzial-akzise-und-zoll-direktion" linktext="true" />, vgl. <intlink letter="672" page="448" line="12" linktext="true" />; die Supplik sollte von Korff wohl an <link ref="schulenburg-kehnert" linktext="false">Schulenburg-Kehnert</link> (?!?) weitergeleitet werden, von dem sie auch eine (abschlägige) Antwort erhielten, vgl. <intlink letter="677" page="463" line="28" linktext="true" />. Elegie meint hier Trauerschrift (keine Gedicht).
 </marginal>
 
 <marginal letter="675" page="454" line="18">
@@ -102927,15 +102931,71 @@ Brief Nr. 675
 </marginal>
 
 <marginal letter="675" page="454" line="28">
-<bzg>Pro Memoria</bzg> 
+<bzg>Pro Memoria</bzg> Gemeint ist vmtl. Hamanns deutsche Supplik wegen der Foyengelder, das er zuletzt an Reichardt sandte, um zu beurteilen, an welcher Regierungsstelle es am besten anzubringen ist, und es womöglich gleich einzureichen, vgl. <intlink letter="672" page="448" line="14" linktext="true" />.
 </marginal>
 
 <marginal letter="675" page="454" line="30">
-<bzg>Jensch</bzg> 
+<bzg>Jensch</bzg> <link ref="jensch-cf" linktext="true" />
 </marginal>
 
 <marginal letter="675" page="454" line="31">
-<bzg>Testament</bzg> Vgl. Hamanns auf den 27. November 1782 datiertes Testament N&#x202F;III,412f., außerdem <intlink letter="677" page="463" line="1" linktext="true" />
+<bzg>Testament</bzg> Vgl. Hamanns auf den 27. November 1782 datiertes Testament N&#x202F;III,412f., außerdem <intlink letter="677" page="463" line="1" linktext="true" />.
+</marginal>
+
+<marginal letter="675" page="454" line="33">
+<bzg>Legat meines seel. Vaters</bzg> Die letztwillige Zuwendung von <link ref="hamann-vjc" linktext="false">Hamanns Vater</link> für <link ref="schumacher-ar" linktext="true" />, die ihn als Magd im Alter pflegte, vgl. N&#x202F;III,412,12–23
+</marginal>
+
+<marginal letter="675" page="455" line="3">
+<bzg>Beichtvater</bzg> <link ref="matthes" linktext="true" />
+</marginal>
+
+<marginal letter="675" page="455" line="6">
+<bzg>Hirtenbrief an den Chef</bzg> Vmtl. ist ein Beschwerdebrief wegen der Voyengelder an <link ref="launay" linktext="false">Launay</link> gemeint. – Ein Hirtenbrief ist eigentlich ein „Kreis- oder Circular-Schreiben eines Bischofes, an die unter ihm stehenden Geistlichen, in Sachen die Seelsorge betreffend“ (<wwwlink address="https://www.woerterbuchnetz.de/Adelung?lemid=H02696">Adelung, Bd.&#x202F;2, Sp.&#x202F;1212, s.v. Hirtenbrief</wwwlink>) und wurde von Hamann bereits im Titel seiner <link ref="hamann" subref="hamann-hirten" linktext="false">gleichnamigen Schrift</link> von 1763 verwendet. Später verwendet er ‚Hirtenbrief‘ als Metapher für eine epistolarische Situation mit starkem hierarchischem Unterschied zwischen Absender und Adressat, vgl. etwa in <intlink letter="592" page="192" line="24" linktext="true" /> für eine Kabinettsorder; der Ausdruck für die entgegengesetzte hierarchische Situation ist ‚Bettelbrief‘, vgl. <intlink letter="689" page="22" line="3" linktext="true" />. Auch seine Eingaben an die <link ref="hamann" subref="hamann-generaladministration" linktext="false">Generaladministration</link> bezeichnet er wiederholt als ‚Hirtenbriefe‘ (<intlink letter="484" page="300" line="24" linktext="true" />), nach der finanzpolitischen Satire in dem <link ref="bernis" subref="bernis-lettre" linktext="false">fingierten Brief von Bernis an Madame de Pompadour</link>, und charakterisiert damit zugleich den von oben herab gesprochenen Tonfall.
+</marginal>
+
+<marginal letter="675" page="455" line="7">
+<bzg>erdichteten&#x202F;…&#x202F;Pompadour</bzg> <link ref="bernis" subref="bernis-lettre" linktext="true" />; vgl. Hamanns intensive Lektüre 1753 (nach einer Abschrift seines Bruders), <intlink letter="15" page="41" line="23" linktext="true" />.
+</marginal>
+
+<marginal letter="675" page="455" line="9" sort="1">
+<bzg>Billet doux</bzg> Wörtlich: süßer Zettel (Liebesbrief); gemeint ist sonst ein kurzer, freundschaftlicher Brief, hier natürlich satirisch zu verstehen.
+</marginal>
+
+<marginal letter="675" page="455" line="9" sort="2">
+<bzg>Philosophen zu S. S.</bzg> <link ref="friedrich-II" linktext="true" /> (nach dessen <link ref="friedrich-II" subref="fr-oeuvres" linktext="false"><titel>Oeuvres du Philosophe de Sans-Souci</titel>, 1762</link>) bzw. das <link ref="geheimes-kabinett" linktext="false">Geheime Kabinett</link>, vgl. <intlink letter="682" page="1" line="1" linktext="true" />.
+</marginal>
+
+<marginal letter="675" page="455" line="10">
+<bzg>Komm&#x202F;…&#x202F;Esther</bzg> <link ref="at-est" subref="at-est4" linktext="false">Est 4,16</link>
+</marginal>
+
+<marginal letter="675" page="455" line="11" sort="1">
+<bzg>Nisi periissem, periissem</bzg> dt. ich wäre verloren, wenn ich nicht verloren wäre; nach dem Ausspruch des verbannten Themistokles, als er in der Fremde sein Glück findet; <link ref="plutarch" subref="plut-vit" linktext="true" />, <titel>Themistocles</titel> 29.
+</marginal>
+
+<marginal letter="675" page="455" line="11" sort="2">
+<bzg>Seit 77</bzg> Seitdem Hamann an das Amt des <link ref="provinzial-akzise-und-zoll-direktion" linktext="false">Packhofverwalter</link> gelangte, vgl. <intlink letter="481" page="292" line="15" linktext="true" />.
+</marginal>
+
+<marginal letter="675" page="455" line="12" sort="1">
+<bzg>Gott Mäusim</bzg> nach dem Festungs-Gott in <link ref="at-dan" subref="at-dan11" linktext="false">Dan 11,36–39</link>, den der König verehrt, nachdem er den Göttern seiner Väter abtrünnige wurde (in der Analogie <link ref="friedrich-II" linktext="true" />); „Karre“ aus Friedrichs Kabinettsordre vom 15. Oktober, vgl. <intlink letter="672" page="447" line="33" linktext="true" />.
+</marginal>
+
+<marginal letter="675" page="455" line="13">
+<bzg>höllische Feuer&#x202F;…&#x202F;stirbt</bzg> <link ref="nt-mk" subref="nt-mk9" linktext="false">Mk 9,50</link> (bzw. <link ref="at-jes" subref="at-jes66" linktext="false">Jes 66,24</link>)
+</marginal>
+
+<marginal letter="675" page="455" line="14">
+<bzg>Fiat voluntas TVA!</bzg> dt. dein Wille geschehe! (<link ref="nt-mt" subref="nt-mt6" linktext="false">Mt 6,10</link>)
+</marginal>
+
+<marginal letter="675" page="455" line="15">
+<bzg>Die Welt&#x202F;…&#x202F;thut</bzg> Str.&#x202F;12, V.&#x202F;1 und 2 aus dem Kirchenlied „Ich komme, JEsu! her zu dir“ von Johann Röling (1634–1679, Nachfolger Simon Dachs auf der Königsberger Professur für Poesie), <wwwlink address="https://gdz.sub.uni-goettingen.de/de/id/PPN856634964?tify=%7B%22pages%22%3A%5B84%2C85%5D%2C%22view%22%3A%22info%22%7D">Quandt, <titel>Neue Sammlung Alter und Neuer Lieder</titel>, S.&#x202F;654</wwwlink>.
+</marginal>
+
+<marginal letter="675" page="455" line="17">
+<bzg>Ihrem –</bzg> Gemeint ist wohl Reichardts kürzlich verstorbener Sohn <link ref="reichardt-w" linktext="false">Wilhelm</link>.
 </marginal>
 
    
